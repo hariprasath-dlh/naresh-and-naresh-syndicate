@@ -43,6 +43,37 @@ try {
       "overflow at " + width,
     );
   }
+  const photos = page.locator(".frame img");
+  assert.equal(await photos.count(), 8);
+  await photos.evaluateAll(images => Promise.all(images.map(image => image.decode())));
+  await page.getByRole("button", {name: "Show photograph 8", exact:true}).click();
+  assert.match(await page.locator(".photofoot").innerText(), /08 \/ 08/);
+  const video = page.locator("video");
+  await video.scrollIntoViewIfNeeded();
+  await page.waitForFunction(() => {
+    const v = document.querySelector("video");
+    return v && v.videoWidth > 0 && !v.paused && v.currentTime > .1 && v.muted && v.loop && v.playsInline;
+  });
+  for (const width of [390,768,1440]) {
+    await page.setViewportSize({width, height: 850});
+    const carousel = page.locator(".machine-rail");
+    await carousel.focus();
+    await carousel.evaluate(el => {el.scrollLeft = 0});
+    await page.getByRole("button",{name:"Next machine"}).click();
+    const position = await carousel.evaluate(el => el.scrollLeft);
+    assert.ok(position > 0);
+    const cycle = await carousel.locator(".group").first().evaluate(el => el.offsetWidth);
+    const fraction = await page.locator(".machine-controls progress").evaluate(el => el.value);
+    assert.ok(Math.abs(fraction - position / cycle) < .002);
+    await page.getByRole("button",{name:"Previous machine"}).click();
+    assert.ok(await carousel.evaluate(el => el.scrollLeft < 3));
+    await carousel.press("ArrowRight");
+    assert.ok(await carousel.evaluate(el => el.scrollLeft > 0));
+    assert.ok(await page.locator(".rail").evaluateAll(els => els.every(el => getComputedStyle(el).scrollbarWidth === "none")));
+    const heights = await page.locator(".group:not(.duplicate) .review").evaluateAll(els => els.map(el=>el.offsetHeight));
+    assert.ok(heights[0] > Math.min(...heights));
+    assert.ok(await page.locator(".footer-brand").evaluate(el => getComputedStyle(el).backgroundColor === "rgba(0, 0, 0, 0)"));
+  }
   await page.getByRole("button", { name: /Sewing Machines/ }).click();
   assert.ok(
     await page.locator(".expanded").getByText("Needle Detector").isVisible(),

@@ -1,4 +1,5 @@
-import { readdirSync, existsSync } from "node:fs";
+import { homepageMedia } from "../data/media";
+import { MachineryCarousel } from "../components/MachineryCarousel";
 import { Nav } from "../components/Nav";
 import {
   Photos,
@@ -19,13 +20,7 @@ function More({ url }: { url: string }) {
   );
 }
 export default function Home() {
-  const files = readdirSync("public/images")
-    .filter((n) => /^about-slide-\d+\.webp$/i.test(n))
-    .sort();
-  const photos = files.length
-    ? files.map((n) => "/images/" + n)
-    : ["/images/about/3.jpg", "/images/about/4.jpg"];
-  const video = existsSync("public/images/service-animation.mp4");
+  const { photos, video } = homepageMedia();
   const schema = {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
@@ -53,8 +48,9 @@ export default function Home() {
       />
       <Nav />
       <main className="wrap" id="main">
-        <section className="intro">
+        <section className={photos.length ? "intro" : "intro copy-only"}>
           <div>
+            <p className="section-label">About Us</p>
             <p className="over">Built on experience. Driven by trust.</p>
             <h1>Your Garment Machinery Partner in Tiruppur.</h1>
             <p>
@@ -68,11 +64,12 @@ export default function Home() {
             </p>
             <More url="/about-us" />
           </div>
-          <Photos images={photos} />
+          {photos.length > 0 && <Photos images={photos} />}
         </section>
         <section className={"service " + (video ? "withvideo" : "")}>
-          {video && <Video />}
+          {video && <Video src={video} />}
           <div>
+            <p className="section-label">Our Service</p>
             <Heading
               line="Beyond machines. Behind your productivity."
               title="Machine Spares & Technical Services."
@@ -118,16 +115,9 @@ export default function Home() {
             line="Discover machinery built for your needs."
             title="Explore Our Machinery."
           />
-          <Ribbon label="Machinery">
-            {menus[0].map((p) => (
-              <a className="machine" key={p.url} href={p.url}>
-                <img src={p.image} alt="" loading="lazy" />
-                <h3>{p.name} ↗</h3>
-              </a>
-            ))}
-          </Ribbon>
+          <MachineryCarousel products={menus[0]} />
         </section>
-        <section>
+        <section className="brands">
           <Heading
             line="Quality begins with the right brands."
             title="Our Brands."
@@ -151,8 +141,9 @@ export default function Home() {
       </main>
       <footer id="contact">
         <div className="wrap foot">
-          <a className="brand" href="/">
-            <img src="/images/logo.png" alt="Naresh & Naresh Syndicate" />
+          <a className="footer-brand" href="/">
+            <img src="/images/footer-emblem.png" alt="" />
+            <img src="/images/footer-wordmark.png" alt="Naresh & Naresh Syndicate" />
           </a>
           <div>
             <h3>Machinery</h3>

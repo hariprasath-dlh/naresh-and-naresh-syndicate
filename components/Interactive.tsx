@@ -1,7 +1,7 @@
 "use client";
 import { useEffect, useState, useRef } from "react";
 import { products } from "../data/site";
-function useMotion() {
+export function useMotion() {
   const ref = useRef<HTMLDivElement>(null),
     [paused, pause] = useState(false),
     [engaged, engage] = useState(false),
@@ -89,7 +89,7 @@ export function Photos({ images }: { images: string[] }) {
     </div>
   );
 }
-export function Video() {
+export function Video({ src }: { src: string }) {
   const m = useMotion(),
     video = useRef<HTMLVideoElement>(null);
   useEffect(() => {
@@ -100,7 +100,7 @@ export function Video() {
     <div ref={m.ref}>
       <video
         ref={video}
-        src="/images/service-animation.mp4"
+        src={src}
         muted
         loop
         playsInline

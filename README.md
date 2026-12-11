@@ -23,18 +23,19 @@ Open http://localhost:3000. For a production-style preview, run `npm.cmd run bui
 
 ## Original assets and decisions
 
-The project directory was empty. The source inventory in `catalog-source.json` maps legacy PHP pages to their original image paths and nearby captions. The display mapping is in the product registry and homepage. Files under `public/images` and `public/img` retain the original server paths.
+The initial project directory was empty. The source inventory in `catalog-source.json` maps legacy PHP pages to their original image paths and nearby captions. The display mapping is in the product registry and homepage. Files under `public/images` and `public/img` retain the original server paths.
 
 | Use | Original source |
 | --- | --- |
 | Company identity | images/logo.png, including the original lettering. The favicon is a transparent crop of its circular emblem. |
-| About slideshow | images/about/3.jpg and 4.jpg from the original About page. These show machinery. The slideshow uses the client's sequential about-slide-*.webp files automatically when present at build time. |
+| About slideshow | public/images/about-slide-01.webp through about-slide-08.webp, copied from the supplied D-drive originals. Build-time discovery scans public recursively and sorts by numeric filename. |
 | Category gateways | images/slides/slide-1.jpg, ironings.jpg, furnitures.jpg and images/home/air-comprosser.jpg |
 | Machinery and furniture | images/home/ and img/furnitures/ |
 | Supplier ribbon | images/client/1.jpg through 4.jpg, showing Strong H, Tony, Edge Genuine Spares and Veehold. The original website also displays 5.jpg (FDM). Confirm the intended four. |
-| Service video | Expected at public/images/service-animation.mp4. The original server returned 404 at the specified URL. The section displays service copy until this file is present at build time. |
+| Service video | public/images/service-animation.mp4, copied from the supplied original. Muted inline playback follows visibility, pause and reduced-motion settings. |
+| Footer | public/images/footer-emblem.png and footer-wordmark.png are transparent derivatives of the original logo. Only the wordmark is white. |
 
-Supply the video to inspect its first/last frames, assess looping, and verify mobile playback and reduced-motion presentation. Supply the intended slideshow set if different from the original About photographs. Confirm review attribution and publication rights. The original contact page lists Monday–Saturday as “09.00 to 09.00” and Sunday closed. Confirm the intended AM/PM before publishing hours.
+Confirm review attribution and publication rights. The original contact page lists Monday–Saturday as “09.00 to 09.00” and Sunday closed. Confirm the intended AM/PM before publishing hours.
 
 ## Research and release
 
@@ -55,3 +56,4 @@ $env:TEST_URL='http://localhost:3000'
 node scripts/verify.mjs
 ```
 Mobile Lighthouse on the local production preview measured Performance 97, Accessibility 100, Best Practices 100 and SEO 69. The SEO audit flagged the intentional demo noindex directive. The full run is saved in lighthouse-report.json. These are local lab measurements.
+The homepage refinement passed the production build and Edge regression suite across all nine widths. The updated suite decoded all eight company photos, verified muted inline assembly video playback, checked both carousel arrows and keyboard navigation, measured progress against scroll position, confirmed variable review heights and transparent footer branding, and checked 97 local URLs. SHA-256 hashes matched the supplied originals for all nine media files.
