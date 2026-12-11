@@ -21,7 +21,7 @@ try {
   await page.evaluate(() => document.fonts.ready);
   assert.equal(
     await page.title(),
-    "Garment Machinery in Tiruppur | Naresh & Naresh Syndicate",
+    "Naresh & Naresh Syndicate",
   );
   assert.equal(await page.locator("h1").count(), 1);
   assert.match(
@@ -70,15 +70,16 @@ try {
     await carousel.press("ArrowRight");
     assert.ok(await carousel.evaluate(el => el.scrollLeft > 0));
     assert.ok(await page.locator(".rail").evaluateAll(els => els.every(el => getComputedStyle(el).scrollbarWidth === "none")));
-    const heights = await page.locator(".group:not(.duplicate) .review").evaluateAll(els => els.map(el=>el.offsetHeight));
-    assert.ok(heights[0] > Math.min(...heights));
+    assert.equal(await page.locator(".review-excerpt").first().evaluate(el => getComputedStyle(el).webkitLineClamp),"2");
     assert.ok(await page.locator(".footer-brand").evaluate(el => getComputedStyle(el).backgroundColor === "rgba(0, 0, 0, 0)"));
   }
   await page.getByRole("button", { name: /Sewing Machines/ }).click();
   assert.ok(
     await page.locator(".expanded").getByText("Needle Detector").isVisible(),
   );
+  await page.waitForFunction(()=>getComputedStyle(document.querySelector('[data-menu="0"] .dropdown-mark'),"::after").transform === "matrix(1, 0, 0, 1, 0, 0)");
   await page.keyboard.press("Escape");
+  await page.waitForFunction(()=>getComputedStyle(document.querySelector('[data-menu="0"] .dropdown-mark'),"::after").transform === "matrix(0, 1, -1, 0, 0, 0)");
   assert.equal(await page.locator(".expanded").count(), 0);
   await page.setViewportSize({ width: 390, height: 844 });
   await page.getByRole("button", { name: /Menu/ }).click();
@@ -103,23 +104,29 @@ try {
   await page.goto(origin);
   const reviews = JSON.parse(readFileSync("data/reviews.json"));
   assert.deepEqual(
-    await page.locator(".group:not(.duplicate) .review p").allTextContents(),
+    await page.locator(".testimonial-group:not([aria-hidden]) .review-excerpt").allTextContents(),
     reviews.map((r) => r[1]),
   );
   assert.deepEqual(
     await page
-      .locator(".group:not(.duplicate) .review strong")
+      .locator(".testimonial-group:not([aria-hidden]) strong")
       .allTextContents(),
     reviews.map((r) => r[0]),
   );
-  const rail = page.locator(".ribbon").last();
-  await rail.locator(".control").click();
-  assert.equal(
-    await rail
-      .locator(".track")
-      .evaluate((el) => getComputedStyle(el).animationPlayState),
-    "paused",
-  );
+  const marquee = page.locator(".testimonial-marquee");
+  await marquee.locator(".control").click();
+  const groups = marquee.locator(".testimonial-group:not([aria-hidden])");
+  assert.deepEqual(await groups.evaluateAll(nodes=>nodes.map(n=>n.children.length)),[6,5]);
+  assert.deepEqual(await groups.evaluateAll(nodes=>nodes.map(n=>getComputedStyle(n).animationDirection)),["normal","reverse"]);
+  assert.ok(await groups.evaluateAll(nodes=>nodes.every(n=>getComputedStyle(n).animationPlayState==="paused")));
+  await groups.first().locator("button").first().focus();
+  await page.keyboard.press("Enter");
+  assert.equal(await page.getByRole("dialog").locator("p").textContent(),reviews[0][1]);
+  await page.keyboard.press("Escape");
+  assert.equal(await page.getByRole("dialog").count(),0);
+  await page.emulateMedia({reducedMotion:"reduce"});
+  assert.equal(await groups.first().evaluate(el=>getComputedStyle(el).animationName),"none");
+  assert.equal(await page.locator('meta[property="og:title"]').getAttribute("content"),"Garment Machinery in Tiruppur | Naresh & Naresh Syndicate");
   await page.getByRole("button", { name: "Copy", exact: true }).click();
   assert.equal(
     await page.evaluate(() => navigator.clipboard.readText()),

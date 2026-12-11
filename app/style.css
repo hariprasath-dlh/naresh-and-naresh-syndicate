@@ -587,3 +587,7 @@ main section { padding-block: clamp(26px, 3.3vw, 46px) }
  .machine {width:min(230px,62vw)}
  .withvideo video {max-height:230px}
 }
+.dropdown-mark {display:inline-block;position:relative;width:10px;height:10px;vertical-align:middle;margin-left:2px}
+.dropdown-mark::before,.dropdown-mark::after {content:"";position:absolute;top:4px;left:0;width:10px;height:1.5px;background:currentColor;border-radius:1px;transition:transform .2s ease}
+.dropdown-mark::after {transform:rotate(90deg)}
+[aria-expanded=true]>.dropdown-mark::after {transform:rotate(0deg)}

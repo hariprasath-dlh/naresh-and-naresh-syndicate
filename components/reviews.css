@@ -1,0 +1,29 @@
+.testimonial-marquee { margin-top:16px }
+.testimonial-edges { position:relative }
+.testimonial-edges::before,.testimonial-edges::after { content:"";position:absolute;inset-block:0;width:25%;z-index:1;pointer-events:none;background:linear-gradient(to right,#fff,transparent) }
+.testimonial-edges::before {left:0}
+.testimonial-edges::after {right:0;transform:rotate(180deg)}
+.testimonial-row,.testimonial-group { display:flex;gap:16px }
+.testimonial-row { overflow:hidden;padding:8px 0;scrollbar-width:none }
+.testimonial-group { flex:none;animation:review-scroll 20s linear infinite }
+.testimonial-row:nth-child(2) .testimonial-group { animation-direction:reverse }
+@keyframes review-scroll { to { transform:translateX(calc(-100% - 16px)) } }
+.testimonial-card { width:256px;padding:16px;border:1px solid var(--line);background:#fff;border-radius:12px;text-align:left;display:grid;align-content:start;gap:8px }
+.reviewer { display:flex;align-items:center;gap:8px;font-size:14px }
+.reviewer b { display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:#f5f2e6;font-size:12px }
+.reviewer strong { font-weight:600 }
+.review-stars { display:block;color:#a37c00;font-size:12px;line-height:1 }
+.review-excerpt { display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:14px;line-height:1.45;height:2.9em;white-space:pre-wrap }
+.testimonial-marquee>.control { margin-top:6px }
+.full-review { width:min(460px,90vw);border:1px solid var(--line);border-radius:14px;padding:24px;color:var(--ink);max-height:85vh }
+.full-review p { white-space:pre-wrap }
+.full-review::backdrop { background:rgb(0 0 0 / 36%) }
+.testimonial-edges:has(:focus-visible)::before,.testimonial-edges:has(:focus-visible)::after {opacity:0}
+.testimonial-row:has(:focus-visible) {overflow-x:auto}
+.testimonial-row:has(:focus-visible) .testimonial-group {animation:none}
+.testimonial-card:focus-visible {outline-offset:-3px}
+@media(prefers-reduced-motion:reduce) {
+ .testimonial-row {overflow-x:auto}
+ .testimonial-group[aria-hidden=true] {display:none}
+ .testimonial-edges::before,.testimonial-edges::after {display:none}
+}

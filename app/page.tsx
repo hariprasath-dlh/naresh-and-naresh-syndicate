@@ -12,6 +12,8 @@ import { categories, menus, descriptions, address, maps } from "../data/site";
 import { Reviews } from "../components/Reviews";
 import { Heading } from "../components/Heading";
 import { production } from "../data/environment";
+export const metadata = { title: "Naresh & Naresh Syndicate" };
+
 function More({ url }: { url: string }) {
   return (
     <a className="btn" href={url}>

@@ -87,7 +87,7 @@ export function Nav() {
                     }
                   }}
                 >
-                  {c.name} ⌄
+                  {c.name} <span className="dropdown-mark" aria-hidden="true" />
                 </button>
                 <div
                   className={"sub " + (open === i ? "expanded" : "")}
