@@ -1,0 +1,1374 @@
+{
+  "index.php": [
+    [
+      "images/logo.png",
+      ""
+    ],
+    [
+      "images/slides/slide-1.jpg",
+      ""
+    ],
+    [
+      "images/slides/furnitures.jpg",
+      ""
+    ],
+    [
+      "images/slides/ironings.jpg",
+      ""
+    ],
+    [
+      "images/slides/slide-3.jpg",
+      ""
+    ],
+    [
+      "images/veehold-2.jpg",
+      "Wholesale & Retail Suppliers....."
+    ],
+    [
+      "images/veehold.jpg",
+      "Wholesale & Retail Suppliers....."
+    ],
+    [
+      "images/home/singer-machine.jpg",
+      "Lock Stitch Machine"
+    ],
+    [
+      "images/home/overlock-machine.jpg",
+      "Overlock Machine"
+    ],
+    [
+      "images/home/flatlock-machine.jpg",
+      "Flatlock Machine"
+    ],
+    [
+      "images/home/placket-machine.jpg",
+      "Placket Machine"
+    ],
+    [
+      "images/home/bartacking-machine.jpg",
+      "Bartacking Machine"
+    ],
+    [
+      "images/home/electronic-hole-machine.jpg",
+      "Electronic Hole Machine"
+    ],
+    [
+      "images/home/snap-attaching-machine.jpg",
+      "Snap Attaching Machine"
+    ],
+    [
+      "images/home/needle-detector.jpg",
+      "Needle Detector"
+    ],
+    [
+      "images/home/fusing-machine.jpg",
+      "Fusing Machine"
+    ],
+    [
+      "images/home/thread-trimming-machine.jpg",
+      "Thread Trimming Machine"
+    ],
+    [
+      "images/home/stitch-machine.jpg",
+      "Stitch Machine"
+    ],
+    [
+      "images/home/rib-cutting-machine.jpg",
+      "Rib Cutting Machine"
+    ],
+    [
+      "images/home/smocking-machine.jpg",
+      "Smocking Machine"
+    ],
+    [
+      "images/home/cone-winding-machine.jpg",
+      "Cone Winding Machine"
+    ],
+    [
+      "images/client/5.jpg",
+      ""
+    ],
+    [
+      "images/client/1.jpg",
+      ""
+    ],
+    [
+      "images/client/2.jpg",
+      ""
+    ],
+    [
+      "images/client/3.jpg",
+      ""
+    ],
+    [
+      "images/client/4.jpg",
+      ""
+    ],
+    [
+      "images/home/singer-machine.jpg",
+      "Lock Stitch Machine"
+    ],
+    [
+      "images/home/overlock-machine.jpg",
+      "Overlock Machine"
+    ],
+    [
+      "images/home/flatlock-machine.jpg",
+      "Flatlock Machine"
+    ],
+    [
+      "images/home/placket-machine.jpg",
+      "Placket Machine"
+    ]
+  ],
+  "about.php": [
+    [
+      "images/logo.png",
+      ""
+    ],
+    [
+      "images/veehold-rubber.jpg",
+      ""
+    ],
+    [
+      "images/fdm.jpg",
+      ""
+    ],
+    [
+      "images/about/4.jpg",
+      ""
+    ],
+    [
+      "images/about/3.jpg",
+      ""
+    ],
+    [
+      "images/client/5.jpg",
+      ""
+    ],
+    [
+      "images/client/1.jpg",
+      ""
+    ],
+    [
+      "images/client/2.jpg",
+      ""
+    ],
+    [
+      "images/client/3.jpg",
+      ""
+    ],
+    [
+      "images/client/4.jpg",
+      ""
+    ],
+    [
+      "images/home/singer-machine.jpg",
+      "Lock Stitch Machine"
+    ],
+    [
+      "images/home/overlock-machine.jpg",
+      "Overlock Machine"
+    ],
+    [
+      "images/home/flatlock-machine.jpg",
+      "Flatlock Machine"
+    ],
+    [
+      "images/home/placket-machine.jpg",
+      "Placket Machine"
+    ]
+  ],
+  "machines.php": [
+    [
+      "images/logo.png",
+      ""
+    ],
+    [
+      "images/home/singer-machine.jpg",
+      "Lock Stitch Machine"
+    ],
+    [
+      "images/home/overlock-machine.jpg",
+      "Overlock Machine"
+    ],
+    [
+      "images/home/flatlock-machine.jpg",
+      "Flatlock Machine"
+    ],
+    [
+      "images/home/placket-machine.jpg",
+      "Placket Machine"
+    ],
+    [
+      "images/home/bartacking-machine.jpg",
+      "Bartacking Machine"
+    ],
+    [
+      "images/home/electronic-hole-machine.jpg",
+      "Electronic Hole Machine"
+    ],
+    [
+      "images/home/snap-attaching-machine.jpg",
+      "Snap Attaching Machine"
+    ],
+    [
+      "images/home/needle-detector.jpg",
+      "Needle Detector"
+    ],
+    [
+      "images/home/fusing-machine.jpg",
+      "Fusing Machine"
+    ],
+    [
+      "images/home/thread-trimming-machine.jpg",
+      "Thread Trimming Machine"
+    ],
+    [
+      "images/home/stitch-machine.jpg",
+      "Stitch Machine"
+    ],
+    [
+      "images/home/rib-cutting-machine.jpg",
+      "Rib Cutting Machine"
+    ],
+    [
+      "images/home/smocking-machine.jpg",
+      "Smocking Machine"
+    ],
+    [
+      "images/home/cone-winding-machine.jpg",
+      "Cone Winding Machine"
+    ],
+    [
+      "images/client/5.jpg",
+      ""
+    ],
+    [
+      "images/client/1.jpg",
+      ""
+    ],
+    [
+      "images/client/2.jpg",
+      ""
+    ],
+    [
+      "images/client/3.jpg",
+      ""
+    ],
+    [
+      "images/client/4.jpg",
+      ""
+    ],
+    [
+      "images/home/singer-machine.jpg",
+      "Lock Stitch Machine"
+    ],
+    [
+      "images/home/overlock-machine.jpg",
+      "Overlock Machine"
+    ],
+    [
+      "images/home/flatlock-machine.jpg",
+      "Flatlock Machine"
+    ],
+    [
+      "images/home/placket-machine.jpg",
+      "Placket Machine"
+    ]
+  ],
+  "singer-machine.php": [
+    [
+      "images/logo.png",
+      ""
+    ],
+    [
+      "images/home/singer-machine.jpg",
+      "Single needle lockstitch computerized direct drive UBT machine"
+    ],
+    [
+      "images/home/singer-machine-2.jpg",
+      "High speed edge cutting sewing machine."
+    ],
+    [
+      "images/home/singer-machine-1.jpg",
+      "Single needle lockstitch sewing machine"
+    ],
+    [
+      "images/home/singer-machine-3.jpg",
+      "High Speed Double Needle Lockstitch Machine - Fixed Bar / Split Bar"
+    ],
+    [
+      "images/home/singer-machine-4.jpg",
+      "Chain stitch sewing machine"
+    ],
+    [
+      "images/client/5.jpg",
+      ""
+    ],
+    [
+      "images/client/1.jpg",
+      ""
+    ],
+    [
+      "images/client/2.jpg",
+      ""
+    ],
+    [
+      "images/client/3.jpg",
+      ""
+    ],
+    [
+      "images/client/4.jpg",
+      ""
+    ],
+    [
+      "images/home/singer-machine.jpg",
+      "Lock Stitch Machine"
+    ],
+    [
+      "images/home/overlock-machine.jpg",
+      "Overlock Machine"
+    ],
+    [
+      "images/home/flatlock-machine.jpg",
+      "Flatlock Machine"
+    ],
+    [
+      "images/home/placket-machine.jpg",
+      "Placket Machine"
+    ]
+  ],
+  "overlock-machine.php": [
+    [
+      "images/logo.png",
+      ""
+    ],
+    [
+      "images/home/overlock-machine.jpg",
+      "Overlock Machines"
+    ],
+    [
+      "images/client/5.jpg",
+      ""
+    ],
+    [
+      "images/client/1.jpg",
+      ""
+    ],
+    [
+      "images/client/2.jpg",
+      ""
+    ],
+    [
+      "images/client/3.jpg",
+      ""
+    ],
+    [
+      "images/client/4.jpg",
+      ""
+    ],
+    [
+      "images/home/singer-machine.jpg",
+      "Lock Stitch Machine"
+    ],
+    [
+      "images/home/overlock-machine.jpg",
+      "Overlock Machine"
+    ],
+    [
+      "images/home/flatlock-machine.jpg",
+      "Flatlock Machine"
+    ],
+    [
+      "images/home/placket-machine.jpg",
+      "Placket Machine"
+    ]
+  ],
+  "flatlock-machine.php": [
+    [
+      "images/logo.png",
+      ""
+    ],
+    [
+      "images/home/flatlock-machine.jpg",
+      "Flatlock Machines"
+    ],
+    [
+      "images/client/5.jpg",
+      ""
+    ],
+    [
+      "images/client/1.jpg",
+      ""
+    ],
+    [
+      "images/client/2.jpg",
+      ""
+    ],
+    [
+      "images/client/3.jpg",
+      ""
+    ],
+    [
+      "images/client/4.jpg",
+      ""
+    ],
+    [
+      "images/home/singer-machine.jpg",
+      "Lock Stitch Machine"
+    ],
+    [
+      "images/home/overlock-machine.jpg",
+      "Overlock Machine"
+    ],
+    [
+      "images/home/flatlock-machine.jpg",
+      "Flatlock Machine"
+    ],
+    [
+      "images/home/placket-machine.jpg",
+      "Placket Machine"
+    ]
+  ],
+  "placket-machine.php": [
+    [
+      "images/logo.png",
+      ""
+    ],
+    [
+      "images/home/placket-machine.jpg",
+      "Placket Machines"
+    ],
+    [
+      "images/client/5.jpg",
+      ""
+    ],
+    [
+      "images/client/1.jpg",
+      ""
+    ],
+    [
+      "images/client/2.jpg",
+      ""
+    ],
+    [
+      "images/client/3.jpg",
+      ""
+    ],
+    [
+      "images/client/4.jpg",
+      ""
+    ],
+    [
+      "images/home/singer-machine.jpg",
+      "Lock Stitch Machine"
+    ],
+    [
+      "images/home/overlock-machine.jpg",
+      "Overlock Machine"
+    ],
+    [
+      "images/home/flatlock-machine.jpg",
+      "Flatlock Machine"
+    ],
+    [
+      "images/home/placket-machine.jpg",
+      "Placket Machine"
+    ]
+  ],
+  "bartacking-machine.php": [
+    [
+      "images/logo.png",
+      ""
+    ],
+    [
+      "images/home/bartacking-machine.jpg",
+      "Bartacking Machines"
+    ],
+    [
+      "images/client/5.jpg",
+      ""
+    ],
+    [
+      "images/client/1.jpg",
+      ""
+    ],
+    [
+      "images/client/2.jpg",
+      ""
+    ],
+    [
+      "images/client/3.jpg",
+      ""
+    ],
+    [
+      "images/client/4.jpg",
+      ""
+    ],
+    [
+      "images/home/singer-machine.jpg",
+      "Lock Stitch Machine"
+    ],
+    [
+      "images/home/overlock-machine.jpg",
+      "Overlock Machine"
+    ],
+    [
+      "images/home/flatlock-machine.jpg",
+      "Flatlock Machine"
+    ],
+    [
+      "images/home/placket-machine.jpg",
+      "Placket Machine"
+    ]
+  ],
+  "electronic-hole-machine.php": [
+    [
+      "images/logo.png",
+      ""
+    ],
+    [
+      "images/home/electronic-hole-machine.jpg",
+      "Electronic Hole Machines"
+    ],
+    [
+      "images/client/5.jpg",
+      ""
+    ],
+    [
+      "images/client/1.jpg",
+      ""
+    ],
+    [
+      "images/client/2.jpg",
+      ""
+    ],
+    [
+      "images/client/3.jpg",
+      ""
+    ],
+    [
+      "images/client/4.jpg",
+      ""
+    ],
+    [
+      "images/home/singer-machine.jpg",
+      "Lock Stitch Machine"
+    ],
+    [
+      "images/home/overlock-machine.jpg",
+      "Overlock Machine"
+    ],
+    [
+      "images/home/flatlock-machine.jpg",
+      "Flatlock Machine"
+    ],
+    [
+      "images/home/placket-machine.jpg",
+      "Placket Machine"
+    ]
+  ],
+  "snap-attaching-machine.php": [
+    [
+      "images/logo.png",
+      ""
+    ],
+    [
+      "images/home/needle-detector.jpg",
+      "Snap Attaching Machines"
+    ],
+    [
+      "images/client/5.jpg",
+      ""
+    ],
+    [
+      "images/client/1.jpg",
+      ""
+    ],
+    [
+      "images/client/2.jpg",
+      ""
+    ],
+    [
+      "images/client/3.jpg",
+      ""
+    ],
+    [
+      "images/client/4.jpg",
+      ""
+    ],
+    [
+      "images/home/singer-machine.jpg",
+      "Lock Stitch Machine"
+    ],
+    [
+      "images/home/overlock-machine.jpg",
+      "Overlock Machine"
+    ],
+    [
+      "images/home/flatlock-machine.jpg",
+      "Flatlock Machine"
+    ],
+    [
+      "images/home/placket-machine.jpg",
+      "Placket Machine"
+    ]
+  ],
+  "back-latch-sewing-machine.php": [
+    [
+      "images/logo.png",
+      ""
+    ],
+    [
+      "images/home/back-latch-sewing-machine.jpeg",
+      "Back Latch Sewing Machines"
+    ],
+    [
+      "images/client/5.jpg",
+      ""
+    ],
+    [
+      "images/client/1.jpg",
+      ""
+    ],
+    [
+      "images/client/2.jpg",
+      ""
+    ],
+    [
+      "images/client/3.jpg",
+      ""
+    ],
+    [
+      "images/client/4.jpg",
+      ""
+    ],
+    [
+      "images/home/singer-machine.jpg",
+      "Lock Stitch Machine"
+    ],
+    [
+      "images/home/overlock-machine.jpg",
+      "Overlock Machine"
+    ],
+    [
+      "images/home/flatlock-machine.jpg",
+      "Flatlock Machine"
+    ],
+    [
+      "images/home/placket-machine.jpg",
+      "Placket Machine"
+    ]
+  ],
+  "needle-detector.php": [
+    [
+      "images/logo.png",
+      ""
+    ],
+    [
+      "images/home/needle-detector.jpg",
+      "Needle Detector"
+    ],
+    [
+      "images/client/5.jpg",
+      ""
+    ],
+    [
+      "images/client/1.jpg",
+      ""
+    ],
+    [
+      "images/client/2.jpg",
+      ""
+    ],
+    [
+      "images/client/3.jpg",
+      ""
+    ],
+    [
+      "images/client/4.jpg",
+      ""
+    ],
+    [
+      "images/home/singer-machine.jpg",
+      "Lock Stitch Machine"
+    ],
+    [
+      "images/home/overlock-machine.jpg",
+      "Overlock Machine"
+    ],
+    [
+      "images/home/flatlock-machine.jpg",
+      "Flatlock Machine"
+    ],
+    [
+      "images/home/placket-machine.jpg",
+      "Placket Machine"
+    ]
+  ],
+  "fusing-machine.php": [
+    [
+      "images/logo.png",
+      ""
+    ],
+    [
+      "images/home/fusing-machine.jpg",
+      "Fusing Machine"
+    ],
+    [
+      "images/client/5.jpg",
+      ""
+    ],
+    [
+      "images/client/1.jpg",
+      ""
+    ],
+    [
+      "images/client/2.jpg",
+      ""
+    ],
+    [
+      "images/client/3.jpg",
+      ""
+    ],
+    [
+      "images/client/4.jpg",
+      ""
+    ],
+    [
+      "images/home/singer-machine.jpg",
+      "Lock Stitch Machine"
+    ],
+    [
+      "images/home/overlock-machine.jpg",
+      "Overlock Machine"
+    ],
+    [
+      "images/home/flatlock-machine.jpg",
+      "Flatlock Machine"
+    ],
+    [
+      "images/home/placket-machine.jpg",
+      "Placket Machine"
+    ]
+  ],
+  "thread-trimming-machine.php": [
+    [
+      "images/logo.png",
+      ""
+    ],
+    [
+      "images/home/thread-trimming-machine.jpg",
+      "Thread Trimming Machine"
+    ],
+    [
+      "images/client/5.jpg",
+      ""
+    ],
+    [
+      "images/client/1.jpg",
+      ""
+    ],
+    [
+      "images/client/2.jpg",
+      ""
+    ],
+    [
+      "images/client/3.jpg",
+      ""
+    ],
+    [
+      "images/client/4.jpg",
+      ""
+    ],
+    [
+      "images/home/singer-machine.jpg",
+      "Lock Stitch Machine"
+    ],
+    [
+      "images/home/overlock-machine.jpg",
+      "Overlock Machine"
+    ],
+    [
+      "images/home/flatlock-machine.jpg",
+      "Flatlock Machine"
+    ],
+    [
+      "images/home/placket-machine.jpg",
+      "Placket Machine"
+    ]
+  ],
+  "stitch-machine.php": [
+    [
+      "images/logo.png",
+      ""
+    ],
+    [
+      "images/home/stitch-machine.jpg",
+      "Stitch Machine"
+    ],
+    [
+      "images/client/5.jpg",
+      ""
+    ],
+    [
+      "images/client/1.jpg",
+      ""
+    ],
+    [
+      "images/client/2.jpg",
+      ""
+    ],
+    [
+      "images/client/3.jpg",
+      ""
+    ],
+    [
+      "images/client/4.jpg",
+      ""
+    ],
+    [
+      "images/home/singer-machine.jpg",
+      "Lock Stitch Machine"
+    ],
+    [
+      "images/home/overlock-machine.jpg",
+      "Overlock Machine"
+    ],
+    [
+      "images/home/flatlock-machine.jpg",
+      "Flatlock Machine"
+    ],
+    [
+      "images/home/placket-machine.jpg",
+      "Placket Machine"
+    ]
+  ],
+  "rib-cutting-machine.php": [
+    [
+      "images/logo.png",
+      ""
+    ],
+    [
+      "images/home/rib-cutting-machine.jpg",
+      "Rib Cutting Machine"
+    ],
+    [
+      "images/client/5.jpg",
+      ""
+    ],
+    [
+      "images/client/1.jpg",
+      ""
+    ],
+    [
+      "images/client/2.jpg",
+      ""
+    ],
+    [
+      "images/client/3.jpg",
+      ""
+    ],
+    [
+      "images/client/4.jpg",
+      ""
+    ],
+    [
+      "images/home/singer-machine.jpg",
+      "Lock Stitch Machine"
+    ],
+    [
+      "images/home/overlock-machine.jpg",
+      "Overlock Machine"
+    ],
+    [
+      "images/home/flatlock-machine.jpg",
+      "Flatlock Machine"
+    ],
+    [
+      "images/home/placket-machine.jpg",
+      "Placket Machine"
+    ]
+  ],
+  "smocking-machine.php": [
+    [
+      "images/logo.png",
+      ""
+    ],
+    [
+      "images/home/smocking-machine.jpg",
+      "Smocking Machine"
+    ],
+    [
+      "images/client/5.jpg",
+      ""
+    ],
+    [
+      "images/client/1.jpg",
+      ""
+    ],
+    [
+      "images/client/2.jpg",
+      ""
+    ],
+    [
+      "images/client/3.jpg",
+      ""
+    ],
+    [
+      "images/client/4.jpg",
+      ""
+    ],
+    [
+      "images/home/singer-machine.jpg",
+      "Lock Stitch Machine"
+    ],
+    [
+      "images/home/overlock-machine.jpg",
+      "Overlock Machine"
+    ],
+    [
+      "images/home/flatlock-machine.jpg",
+      "Flatlock Machine"
+    ],
+    [
+      "images/home/placket-machine.jpg",
+      "Placket Machine"
+    ]
+  ],
+  "cone-winding-machine.php": [
+    [
+      "images/logo.png",
+      ""
+    ],
+    [
+      "images/home/cone-winding-machine.jpg",
+      "Cone Winding Machine"
+    ],
+    [
+      "images/client/5.jpg",
+      ""
+    ],
+    [
+      "images/client/1.jpg",
+      ""
+    ],
+    [
+      "images/client/2.jpg",
+      ""
+    ],
+    [
+      "images/client/3.jpg",
+      ""
+    ],
+    [
+      "images/client/4.jpg",
+      ""
+    ],
+    [
+      "images/home/singer-machine.jpg",
+      "Lock Stitch Machine"
+    ],
+    [
+      "images/home/overlock-machine.jpg",
+      "Overlock Machine"
+    ],
+    [
+      "images/home/flatlock-machine.jpg",
+      "Flatlock Machine"
+    ],
+    [
+      "images/home/placket-machine.jpg",
+      "Placket Machine"
+    ]
+  ],
+  "ironings.php": [
+    [
+      "images/logo.png",
+      ""
+    ],
+    [
+      "images/home/vacuum-ironing-table.jpg",
+      "Vacuum Ironing Tables"
+    ],
+    [
+      "images/home/stain-removing-equipments.jpg",
+      "Stain Removing Equipment"
+    ],
+    [
+      "images/home/steam-generator.jpg",
+      "Steam Generator"
+    ],
+    [
+      "images/home/oil-fired-boiler.jpg",
+      "Oil Fired Boiler"
+    ],
+    [
+      "images/client/5.jpg",
+      ""
+    ],
+    [
+      "images/client/1.jpg",
+      ""
+    ],
+    [
+      "images/client/2.jpg",
+      ""
+    ],
+    [
+      "images/client/3.jpg",
+      ""
+    ],
+    [
+      "images/client/4.jpg",
+      ""
+    ],
+    [
+      "images/home/singer-machine.jpg",
+      "Lock Stitch Machine"
+    ],
+    [
+      "images/home/overlock-machine.jpg",
+      "Overlock Machine"
+    ],
+    [
+      "images/home/flatlock-machine.jpg",
+      "Flatlock Machine"
+    ],
+    [
+      "images/home/placket-machine.jpg",
+      "Placket Machine"
+    ]
+  ],
+  "vacuum-ironing-tables.php": [
+    [
+      "images/logo.png",
+      ""
+    ],
+    [
+      "images/home/vacuum-ironing-table.jpg",
+      "Vacuum Ironing Table"
+    ],
+    [
+      "images/client/5.jpg",
+      ""
+    ],
+    [
+      "images/client/1.jpg",
+      ""
+    ],
+    [
+      "images/client/2.jpg",
+      ""
+    ],
+    [
+      "images/client/3.jpg",
+      ""
+    ],
+    [
+      "images/client/4.jpg",
+      ""
+    ],
+    [
+      "images/home/singer-machine.jpg",
+      "Lock Stitch Machine"
+    ],
+    [
+      "images/home/overlock-machine.jpg",
+      "Overlock Machine"
+    ],
+    [
+      "images/home/flatlock-machine.jpg",
+      "Flatlock Machine"
+    ],
+    [
+      "images/home/placket-machine.jpg",
+      "Placket Machine"
+    ]
+  ],
+  "stain-removing-equipments.php": [
+    [
+      "images/logo.png",
+      ""
+    ],
+    [
+      "images/home/stain-removing-equipments.jpg",
+      "Stain Removing Equipment"
+    ],
+    [
+      "images/client/5.jpg",
+      ""
+    ],
+    [
+      "images/client/1.jpg",
+      ""
+    ],
+    [
+      "images/client/2.jpg",
+      ""
+    ],
+    [
+      "images/client/3.jpg",
+      ""
+    ],
+    [
+      "images/client/4.jpg",
+      ""
+    ],
+    [
+      "images/home/singer-machine.jpg",
+      "Lock Stitch Machine"
+    ],
+    [
+      "images/home/overlock-machine.jpg",
+      "Overlock Machine"
+    ],
+    [
+      "images/home/flatlock-machine.jpg",
+      "Flatlock Machine"
+    ],
+    [
+      "images/home/placket-machine.jpg",
+      "Placket Machine"
+    ]
+  ],
+  "steam-generators.php": [
+    [
+      "images/logo.png",
+      ""
+    ],
+    [
+      "images/home/steam-generator.jpg",
+      "Steam Generator"
+    ],
+    [
+      "images/client/5.jpg",
+      ""
+    ],
+    [
+      "images/client/1.jpg",
+      ""
+    ],
+    [
+      "images/client/2.jpg",
+      ""
+    ],
+    [
+      "images/client/3.jpg",
+      ""
+    ],
+    [
+      "images/client/4.jpg",
+      ""
+    ],
+    [
+      "images/home/singer-machine.jpg",
+      "Lock Stitch Machine"
+    ],
+    [
+      "images/home/overlock-machine.jpg",
+      "Overlock Machine"
+    ],
+    [
+      "images/home/flatlock-machine.jpg",
+      "Flatlock Machine"
+    ],
+    [
+      "images/home/placket-machine.jpg",
+      "Placket Machine"
+    ]
+  ],
+  "oil-fired-boilers.php": [
+    [
+      "images/logo.png",
+      ""
+    ],
+    [
+      "images/home/oil-fired-boiler.jpg",
+      "Oil Fired Boiler"
+    ],
+    [
+      "images/client/5.jpg",
+      ""
+    ],
+    [
+      "images/client/1.jpg",
+      ""
+    ],
+    [
+      "images/client/2.jpg",
+      ""
+    ],
+    [
+      "images/client/3.jpg",
+      ""
+    ],
+    [
+      "images/client/4.jpg",
+      ""
+    ],
+    [
+      "images/home/singer-machine.jpg",
+      "Lock Stitch Machine"
+    ],
+    [
+      "images/home/overlock-machine.jpg",
+      "Overlock Machine"
+    ],
+    [
+      "images/home/flatlock-machine.jpg",
+      "Flatlock Machine"
+    ],
+    [
+      "images/home/placket-machine.jpg",
+      "Placket Machine"
+    ]
+  ],
+  "furnitures.php": [
+    [
+      "images/logo.png",
+      ""
+    ],
+    [
+      "images/client/5.jpg",
+      ""
+    ],
+    [
+      "images/client/1.jpg",
+      ""
+    ],
+    [
+      "images/client/2.jpg",
+      ""
+    ],
+    [
+      "images/client/3.jpg",
+      ""
+    ],
+    [
+      "images/client/4.jpg",
+      ""
+    ],
+    [
+      "images/home/singer-machine.jpg",
+      "Lock Stitch Machine"
+    ],
+    [
+      "images/home/overlock-machine.jpg",
+      "Overlock Machine"
+    ],
+    [
+      "images/home/flatlock-machine.jpg",
+      "Flatlock Machine"
+    ],
+    [
+      "images/home/placket-machine.jpg",
+      "Placket Machine"
+    ]
+  ],
+  "others.php": [
+    [
+      "images/logo.png",
+      ""
+    ],
+    [
+      "images/home/air-comprosser.jpg",
+      "Air Compressor"
+    ],
+    [
+      "images/home/stabilizer.jpg",
+      "Stabilizer"
+    ],
+    [
+      "images/home/motor.jpg",
+      "Motors"
+    ],
+    [
+      "images/home/attd.jpg",
+      "Computerized By Electric"
+    ],
+    [
+      "images/home/attdp.jpg",
+      "Computerized by Pneumatic"
+    ],
+    [
+      "images/client/5.jpg",
+      ""
+    ],
+    [
+      "images/client/1.jpg",
+      ""
+    ],
+    [
+      "images/client/2.jpg",
+      ""
+    ],
+    [
+      "images/client/3.jpg",
+      ""
+    ],
+    [
+      "images/client/4.jpg",
+      ""
+    ],
+    [
+      "images/home/singer-machine.jpg",
+      "Lock Stitch Machine"
+    ],
+    [
+      "images/home/overlock-machine.jpg",
+      "Overlock Machine"
+    ],
+    [
+      "images/home/flatlock-machine.jpg",
+      "Flatlock Machine"
+    ],
+    [
+      "images/home/placket-machine.jpg",
+      "Placket Machine"
+    ]
+  ],
+  "contact.php": [
+    [
+      "images/logo.png",
+      ""
+    ],
+    [
+      "images/client/5.jpg",
+      ""
+    ],
+    [
+      "images/client/1.jpg",
+      ""
+    ],
+    [
+      "images/client/2.jpg",
+      ""
+    ],
+    [
+      "images/client/3.jpg",
+      ""
+    ],
+    [
+      "images/client/4.jpg",
+      ""
+    ],
+    [
+      "images/home/singer-machine.jpg",
+      "Lock Stitch Machine"
+    ],
+    [
+      "images/home/overlock-machine.jpg",
+      "Overlock Machine"
+    ],
+    [
+      "images/home/flatlock-machine.jpg",
+      "Flatlock Machine"
+    ],
+    [
+      "images/home/placket-machine.jpg",
+      "Placket Machine"
+    ]
+  ]
+}

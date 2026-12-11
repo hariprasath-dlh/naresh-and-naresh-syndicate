@@ -1,0 +1,22 @@
+{
+  "name": "naresh-syndicate",
+  "private": true,
+  "scripts": {
+    "dev": "node node_modules/next/dist/bin/next dev",
+    "build": "node node_modules/next/dist/bin/next build --webpack",
+    "start": "node node_modules/next/dist/bin/next start"
+  },
+  "dependencies": {
+    "next": "^16",
+    "react": "^19",
+    "react-dom": "^19",
+    "@fontsource-variable/manrope": "^5",
+    "@fontsource/barlow-condensed": "^5"
+  },
+  "devDependencies": {
+    "typescript": "^5",
+    "@types/react": "^19",
+    "@types/node": "^24",
+    "playwright-core": "^1"
+  }
+}

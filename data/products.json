@@ -1,0 +1,296 @@
+[
+  {
+    "name": "Sewing Machines",
+    "category": "Sewing Machines",
+    "image": "/images/slides/slide-1.jpg",
+    "url": "/sewing-machines",
+    "aliases": ""
+  },
+  {
+    "name": "Ironing Equipment",
+    "category": "Ironing Equipment",
+    "image": "/images/slides/ironings.jpg",
+    "url": "/ironing-equipment",
+    "aliases": ""
+  },
+  {
+    "name": "Furniture",
+    "category": "Furniture",
+    "image": "/images/slides/furnitures.jpg",
+    "url": "/furniture",
+    "aliases": ""
+  },
+  {
+    "name": "Other Machinery",
+    "category": "Other Machinery",
+    "image": "/images/home/air-comprosser.jpg",
+    "url": "/other-machinery",
+    "aliases": ""
+  },
+  {
+    "name": "Lock Stitch Machine",
+    "category": "Sewing Machines",
+    "image": "/images/home/singer-machine.jpg",
+    "url": "/sewing-machines/lock-stitch-machine",
+    "aliases": "lockstitch singer"
+  },
+  {
+    "name": "Overlock Machine",
+    "category": "Sewing Machines",
+    "image": "/images/home/overlock-machine.jpg",
+    "url": "/sewing-machines/overlock-machine",
+    "aliases": "lockstitch singer"
+  },
+  {
+    "name": "Flatlock Machine",
+    "category": "Sewing Machines",
+    "image": "/images/home/flatlock-machine.jpg",
+    "url": "/sewing-machines/flatlock-machine",
+    "aliases": "lockstitch singer"
+  },
+  {
+    "name": "Placket Machine",
+    "category": "Sewing Machines",
+    "image": "/images/home/placket-machine.jpg",
+    "url": "/sewing-machines/placket-machine",
+    "aliases": ""
+  },
+  {
+    "name": "Bartacking Machine",
+    "category": "Sewing Machines",
+    "image": "/images/home/bartacking-machine.jpg",
+    "url": "/sewing-machines/bartacking-machine",
+    "aliases": ""
+  },
+  {
+    "name": "Electronic Hole Machine",
+    "category": "Sewing Machines",
+    "image": "/images/home/electronic-hole-machine.jpg",
+    "url": "/sewing-machines/electronic-hole-machine",
+    "aliases": ""
+  },
+  {
+    "name": "Snap Attaching Machine",
+    "category": "Sewing Machines",
+    "image": "/images/home/snap-attaching-machine.jpg",
+    "url": "/sewing-machines/snap-attaching-machine",
+    "aliases": ""
+  },
+  {
+    "name": "Needle Detector",
+    "category": "Sewing Machines",
+    "image": "/images/home/needle-detector.jpg",
+    "url": "/sewing-machines/needle-detector",
+    "aliases": ""
+  },
+  {
+    "name": "Fusing Machine",
+    "category": "Sewing Machines",
+    "image": "/images/home/fusing-machine.jpg",
+    "url": "/sewing-machines/fusing-machine",
+    "aliases": ""
+  },
+  {
+    "name": "Thread Trimming Machine",
+    "category": "Sewing Machines",
+    "image": "/images/home/thread-trimming-machine.jpg",
+    "url": "/sewing-machines/thread-trimming-machine",
+    "aliases": ""
+  },
+  {
+    "name": "Stitch Machine",
+    "category": "Sewing Machines",
+    "image": "/images/home/stitch-machine.jpg",
+    "url": "/sewing-machines/stitch-machine",
+    "aliases": ""
+  },
+  {
+    "name": "Rib Cutting Machine",
+    "category": "Sewing Machines",
+    "image": "/images/home/rib-cutting-machine.jpg",
+    "url": "/sewing-machines/rib-cutting-machine",
+    "aliases": ""
+  },
+  {
+    "name": "Smocking Machine",
+    "category": "Sewing Machines",
+    "image": "/images/home/smocking-machine.jpg",
+    "url": "/sewing-machines/smocking-machine",
+    "aliases": ""
+  },
+  {
+    "name": "Cone Winding Machine",
+    "category": "Sewing Machines",
+    "image": "/images/home/cone-winding-machine.jpg",
+    "url": "/sewing-machines/cone-winding-machine",
+    "aliases": ""
+  },
+  {
+    "name": "Single needle lockstitch computerized direct drive UBT machine",
+    "category": "Sewing Machines",
+    "image": "/images/home/singer-machine.jpg",
+    "url": "/sewing-machines/single-needle-lockstitch-computerized-direct-drive-ubt-machine",
+    "aliases": "lockstitch singer"
+  },
+  {
+    "name": "High speed edge cutting sewing machine.",
+    "category": "Sewing Machines",
+    "image": "/images/home/singer-machine-2.jpg",
+    "url": "/sewing-machines/high-speed-edge-cutting-sewing-machine",
+    "aliases": ""
+  },
+  {
+    "name": "Single needle lockstitch sewing machine",
+    "category": "Sewing Machines",
+    "image": "/images/home/singer-machine-1.jpg",
+    "url": "/sewing-machines/single-needle-lockstitch-sewing-machine",
+    "aliases": "lockstitch singer"
+  },
+  {
+    "name": "High Speed Double Needle Lockstitch Machine - Fixed Bar / Split Bar",
+    "category": "Sewing Machines",
+    "image": "/images/home/singer-machine-3.jpg",
+    "url": "/sewing-machines/high-speed-double-needle-lockstitch-machine-fixed-bar-split-bar",
+    "aliases": "lockstitch singer"
+  },
+  {
+    "name": "Chain stitch sewing machine",
+    "category": "Sewing Machines",
+    "image": "/images/home/singer-machine-4.jpg",
+    "url": "/sewing-machines/chain-stitch-sewing-machine",
+    "aliases": ""
+  },
+  {
+    "name": "Back Latch Sewing Machine",
+    "category": "Sewing Machines",
+    "image": "/images/home/back-latch-sewing-machine.jpeg",
+    "url": "/sewing-machines/back-latch-sewing-machine",
+    "aliases": ""
+  },
+  {
+    "name": "Vacuum Ironing Tables",
+    "category": "Ironing Equipment",
+    "image": "/images/home/vacuum-ironing-table.jpg",
+    "url": "/ironing-equipment/vacuum-ironing-tables",
+    "aliases": ""
+  },
+  {
+    "name": "Stain Removing Equipment",
+    "category": "Ironing Equipment",
+    "image": "/images/home/stain-removing-equipments.jpg",
+    "url": "/ironing-equipment/stain-removing-equipment",
+    "aliases": ""
+  },
+  {
+    "name": "Steam Generator",
+    "category": "Ironing Equipment",
+    "image": "/images/home/steam-generator.jpg",
+    "url": "/ironing-equipment/steam-generator",
+    "aliases": ""
+  },
+  {
+    "name": "Oil Fired Boiler",
+    "category": "Ironing Equipment",
+    "image": "/images/home/oil-fired-boiler.jpg",
+    "url": "/ironing-equipment/oil-fired-boiler",
+    "aliases": ""
+  },
+  {
+    "name": "Vacuum Ironing Table",
+    "category": "Ironing Equipment",
+    "image": "/images/home/vacuum-ironing-table.jpg",
+    "url": "/ironing-equipment/vacuum-ironing-table",
+    "aliases": ""
+  },
+  {
+    "name": "Air Compressor",
+    "category": "Other Machinery",
+    "image": "/images/home/air-comprosser.jpg",
+    "url": "/other-machinery/air-compressor",
+    "aliases": ""
+  },
+  {
+    "name": "Stabilizer",
+    "category": "Other Machinery",
+    "image": "/images/home/stabilizer.jpg",
+    "url": "/other-machinery/stabilizer",
+    "aliases": ""
+  },
+  {
+    "name": "Motors",
+    "category": "Other Machinery",
+    "image": "/images/home/motor.jpg",
+    "url": "/other-machinery/motors",
+    "aliases": ""
+  },
+  {
+    "name": "Computerized By Electric",
+    "category": "Other Machinery",
+    "image": "/images/home/attd.jpg",
+    "url": "/other-machinery/computerized-by-electric",
+    "aliases": ""
+  },
+  {
+    "name": "Computerized by Pneumatic",
+    "category": "Other Machinery",
+    "image": "/images/home/attdp.jpg",
+    "url": "/other-machinery/computerized-by-pneumatic",
+    "aliases": ""
+  },
+  {
+    "name": "Cutting Table",
+    "category": "Furniture",
+    "image": "/img/furnitures/4.jpg",
+    "url": "/furniture/cutting-table",
+    "aliases": ""
+  },
+  {
+    "name": "Checking Table",
+    "category": "Furniture",
+    "image": "/img/furnitures/2.jpg",
+    "url": "/furniture/checking-table",
+    "aliases": ""
+  },
+  {
+    "name": "Working Table",
+    "category": "Furniture",
+    "image": "",
+    "url": "/furniture/working-table",
+    "aliases": ""
+  },
+  {
+    "name": "Machine Spares & Technical Services",
+    "category": "Our Service",
+    "image": "",
+    "url": "/our-service",
+    "aliases": "sewing machine spares spare parts repairs"
+  },
+  {
+    "name": "Butterfly Table",
+    "category": "Furniture",
+    "image": "/img/furnitures/1.jpg",
+    "url": "/furniture/butterfly-table",
+    "aliases": ""
+  },
+  {
+    "name": "Single Checking Table",
+    "category": "Furniture",
+    "image": "/img/furnitures/3.jpg",
+    "url": "/furniture/single-checking-table",
+    "aliases": ""
+  },
+  {
+    "name": "Bench",
+    "category": "Furniture",
+    "image": "/img/furnitures/bench.jpg",
+    "url": "/furniture/bench",
+    "aliases": ""
+  },
+  {
+    "name": "Stool",
+    "category": "Furniture",
+    "image": "/img/furnitures/stool.jpg",
+    "url": "/furniture/stool",
+    "aliases": ""
+  }
+]
