@@ -608,3 +608,9 @@ main section { padding-block: clamp(26px, 3.3vw, 46px) }
 @media(prefers-reduced-motion:reduce){.brand-set[aria-hidden=true]{display:none}.brand-track,.brand-set{width:100%;justify-content:space-evenly}.brand-set{padding:0;gap:4px}.brand-set span{width:min(22%,122px)}.brand-set img{max-width:100%}}
 @media(max-width:480px){.ribbon-face{height:56px}.gold-ribbon{padding-inline:14px}.brand-set{gap:14px;padding-right:14px}.brand-set span{width:96px;height:36px}.brand-set img{width:88%}}
 @media(prefers-reduced-motion:reduce){.brand-set{gap:4px;padding:0}.brand-set span{width:min(22%,122px)}}
+/* The four category gateways share a single frame and internal dividers. */
+#categories .cards{gap:1px;border:1px solid var(--line);background:var(--line);border-radius:10px;overflow:hidden}
+#categories .card{border:0;border-radius:0;box-shadow:none;min-width:0}
+#categories .card img{transition:transform .24s}
+#categories .card:focus-visible{outline-offset:-3px}
+@media(hover:hover){#categories .card:hover{position:relative;z-index:1;transform:translateY(-2px);box-shadow:0 4px 14px #2828281c}#categories .card:hover img{transform:translateY(-3px)}}

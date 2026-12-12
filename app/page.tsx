@@ -1,4 +1,5 @@
 import { homepageMedia } from "../data/media";
+import { machineLinks } from "../data/sewing";
 import { MachineryCarousel } from "../components/MachineryCarousel";
 import { Nav } from "../components/Nav";
 import {
@@ -6,7 +7,7 @@ import {
   Video,
   Search,
 } from "../components/Interactive";
-import { categories, menus, descriptions } from "../data/site";
+import { categories, descriptions } from "../data/site";
 import { ApprovedReviews } from "../components/ApprovedReviews";
 import { Brands } from "../components/Brands";
 import { Footer } from "../components/Footer";
@@ -98,7 +99,7 @@ export default function Home() {
             line="Discover machinery built for your needs."
             title="Explore Our Machinery."
           />
-          <MachineryCarousel products={menus[0]} />
+          <MachineryCarousel products={machineLinks} />
         </section>
         <Brands />
         <ApprovedReviews />

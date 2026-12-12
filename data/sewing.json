@@ -1,0 +1,835 @@
+[
+  {
+    "slug": "single-needle-lockstitch-computerized-direct-drive-ubt-machine",
+    "family": "Lockstitch Machines",
+    "use": "Straight stitching and specialised seams",
+    "name": "Single Needle Computerized Direct Drive UBT Lockstitch Machine",
+    "lead": "Straight stitching with integrated thread trimming.",
+    "overview": "A computerized single-needle machine for regular garment assembly. Its direct-drive system and under-bed trimmer (UBT) combine sewing and thread trimming in one machine.",
+    "features": [
+      "Single-needle lockstitch",
+      "Computerized controls",
+      "Direct-drive operation",
+      "Under-bed thread trimmer"
+    ],
+    "specs": [
+      [
+        "Brand / series",
+        "FDM FD 9600C"
+      ],
+      [
+        "Drive",
+        "Direct drive"
+      ],
+      [
+        "Trimming",
+        "Under-bed trimmer"
+      ],
+      [
+        "Needle configuration",
+        "Single needle"
+      ]
+    ],
+    "applications": [
+      "Straight seams",
+      "Shirt and uniform assembly",
+      "General garment stitching"
+    ],
+    "models": [
+      "FD 9600C"
+    ],
+    "image": "/images/single-needle-direct-drive-ubt-lockstitch.webp",
+    "width": 1024,
+    "height": 1024,
+    "application": "Stitching"
+  },
+  {
+    "slug": "high-speed-edge-cutting-sewing-machine",
+    "family": "Lockstitch Machines",
+    "use": "Straight stitching and specialised seams",
+    "name": "High Speed Edge Cutting Sewing Machine",
+    "lead": "Stitch and trim in one operation.",
+    "overview": "This machine combines sewing with fabric-edge cutting. It is useful for production tasks that require a trimmed edge alongside the seam.",
+    "features": [
+      "Integrated edge-cutting function",
+      "Automatic lubrication",
+      "Dedicated industrial stitching configuration"
+    ],
+    "specs": [
+      [
+        "Brand / model",
+        "FDM FD 5200"
+      ],
+      [
+        "Catalogue speed",
+        "4,500 rpm"
+      ],
+      [
+        "Stitch length",
+        "5 mm"
+      ],
+      [
+        "Motor rating",
+        "250 W"
+      ]
+    ],
+    "applications": [
+      "Seam-edge preparation",
+      "Garment assembly with edge trimming"
+    ],
+    "models": [
+      "FD 5200"
+    ],
+    "image": "/images/high-speed-edge-cutting-sewing-machine.webp",
+    "width": 1024,
+    "height": 1024,
+    "application": "Stitching"
+  },
+  {
+    "slug": "single-needle-lockstitch-sewing-machine",
+    "family": "Lockstitch Machines",
+    "use": "Straight stitching and specialised seams",
+    "name": "Single Needle Lockstitch Sewing Machine",
+    "lead": "A versatile choice for everyday straight seams.",
+    "overview": "Designed for regular stitching of light to medium-weight fabrics. The two catalogue models suit a range of apparel assembly requirements.",
+    "features": [
+      "Single-needle straight stitching",
+      "Automatic lubrication",
+      "Two catalogue models"
+    ],
+    "specs": [
+      [
+        "Brand / models",
+        "FDM FD 8700 / FD 8700D"
+      ],
+      [
+        "Catalogue speed",
+        "5,000 rpm (both)"
+      ],
+      [
+        "Stitch length",
+        "5 mm"
+      ],
+      [
+        "Presser foot lift",
+        "5–13 mm"
+      ]
+    ],
+    "applications": [
+      "Shirts and blouses",
+      "Uniforms",
+      "Cotton and polyester apparel"
+    ],
+    "models": [
+      "FD 8700",
+      "FD 8700D"
+    ],
+    "image": "/images/single-needle-lockstitch-sewing-machine.webp",
+    "width": 1024,
+    "height": 1024,
+    "application": "Stitching"
+  },
+  {
+    "slug": "high-speed-double-needle-lockstitch-machine-fixed-bar-split-bar",
+    "family": "Lockstitch Machines",
+    "use": "Straight stitching and specialised seams",
+    "name": "High Speed Double Needle Lockstitch Machine",
+    "lead": "Two parallel stitch lines in a single pass.",
+    "overview": "A double-needle lockstitch machine for operations that need two parallel seams. The original catalogue includes fixed-bar and split-bar configurations.",
+    "features": [
+      "Double-needle lockstitch",
+      "Parallel stitching",
+      "Fixed-bar / split-bar options"
+    ],
+    "specs": [
+      [
+        "Brand / models",
+        "FDM FD 842 / FD 845"
+      ],
+      [
+        "FD 842 speed",
+        "4,000 rpm"
+      ],
+      [
+        "FD 845 speed",
+        "3,000 rpm"
+      ],
+      [
+        "Stitch length",
+        "4 mm (both)"
+      ]
+    ],
+    "applications": [
+      "Parallel garment seams",
+      "Decorative double stitching",
+      "Apparel assembly"
+    ],
+    "models": [
+      "FD 842",
+      "FD 845"
+    ],
+    "image": "/images/double-needle-lockstitch-machine.webp",
+    "width": 1024,
+    "height": 1024,
+    "application": "Stitching"
+  },
+  {
+    "slug": "chain-stitch-sewing-machine",
+    "family": "Lockstitch Machines",
+    "use": "Straight stitching and specialised seams",
+    "name": "Chain Stitch Sewing Machine",
+    "lead": "Interlinked stitches for specialised seams.",
+    "overview": "A dedicated chain stitch machine for garment operations requiring looped thread construction rather than lockstitch. Select the appropriate configuration with the supplier.",
+    "features": [
+      "Chain stitch formation",
+      "Multiple catalogue variants",
+      "Dedicated industrial sewing operation"
+    ],
+    "specs": [
+      [
+        "Brand / models",
+        "FDM FD 380-1 / FD 380-2 / FD 380-3"
+      ],
+      [
+        "Stitch type",
+        "Chain stitch"
+      ],
+      [
+        "Catalogue stitch length",
+        "4 mm"
+      ]
+    ],
+    "applications": [
+      "Chain-stitched garment seams",
+      "Specialised apparel assembly"
+    ],
+    "models": [
+      "FD 380-1",
+      "FD 380-2",
+      "FD 380-3"
+    ],
+    "image": "/images/chain-stitch-sewing-machine.webp",
+    "width": 1024,
+    "height": 1024,
+    "application": "Stitching"
+  },
+  {
+    "slug": "overlock-machine",
+    "family": "Overlock Machines",
+    "use": "Fabric joining and edge finishing",
+    "name": "High Speed Overlock Sewing Machines",
+    "lead": "Neat edges and joined seams.",
+    "overview": "Overlock machines join fabric while finishing its edges. Different needle and thread configurations suit different seam requirements.",
+    "features": [
+      "Fabric-edge trimming",
+      "Overlock seam formation",
+      "Three- to six-thread catalogue options"
+    ],
+    "specs": [
+      [
+        "Brand",
+        "FDM"
+      ],
+      [
+        "FD 737",
+        "1 needle / 3 threads / 6,000 rpm"
+      ],
+      [
+        "FD 747",
+        "2 needles / 4 threads / 6,000 rpm"
+      ],
+      [
+        "FD 757",
+        "2 needles / 5 threads / 5,500 rpm"
+      ],
+      [
+        "FD 767",
+        "2 needles / 6 threads / 5,500 rpm"
+      ]
+    ],
+    "applications": [
+      "Knitwear assembly",
+      "T-shirt seams",
+      "Fabric-edge finishing"
+    ],
+    "models": [
+      "FD 737",
+      "FD 747",
+      "FD 757",
+      "FD 767"
+    ],
+    "image": "/images/overlock-machines.webp",
+    "width": 1024,
+    "height": 1024,
+    "application": "Stitching"
+  },
+  {
+    "slug": "flatlock-machine",
+    "family": "Flatlock Machines",
+    "use": "Knitwear hems and coverstitch",
+    "name": "Flatlock Machines – Flatbed / Cylinderbed",
+    "lead": "Smooth hems for everyday knitwear.",
+    "overview": "Flatlock machines in the original catalogue include flatbed and cylinderbed designs. They are used for flat seam and coverstitch operations, depending on the selected configuration.",
+    "features": [
+      "Flatbed and cylinderbed options",
+      "Multiple needle and thread configurations",
+      "Dedicated garment finishing operation"
+    ],
+    "specs": [
+      [
+        "Brand / models",
+        "FDM FD 500-D / FD 600-D"
+      ],
+      [
+        "Needles",
+        "2 or 3"
+      ],
+      [
+        "Threads",
+        "4 or 5"
+      ],
+      [
+        "Catalogue speed",
+        "6,000 rpm"
+      ]
+    ],
+    "applications": [
+      "T-shirt hems",
+      "Sleeve finishing",
+      "Knitwear coverstitch operations"
+    ],
+    "models": [
+      "FD 500-D",
+      "FD 600-D"
+    ],
+    "image": "/images/flatlock-machines.webp",
+    "width": 1024,
+    "height": 1024,
+    "application": "Stitching"
+  },
+  {
+    "slug": "placket-machine",
+    "family": "Placket Machine",
+    "use": "Shirt front openings",
+    "name": "Shirt Front Placket Machine",
+    "lead": "Dedicated stitching for shirt openings.",
+    "overview": "A specialised multi-needle machine used for stitching front plackets, the fabric section around a shirt’s button opening.",
+    "features": [
+      "Dedicated front-placket operation",
+      "Four-needle configuration",
+      "Six-thread configuration"
+    ],
+    "specs": [
+      [
+        "Brand / model",
+        "FDM FD 1404-PSF"
+      ],
+      [
+        "Needles",
+        "4"
+      ],
+      [
+        "Threads",
+        "6"
+      ],
+      [
+        "Catalogue speed",
+        "4,500 rpm"
+      ]
+    ],
+    "applications": [
+      "Shirt front plackets",
+      "Uniform shirt production"
+    ],
+    "models": [
+      "FD 1404-PSF"
+    ],
+    "image": "/images/shirt-front-placket-machine.webp",
+    "width": 1024,
+    "height": 1024,
+    "application": "Specialised operations"
+  },
+  {
+    "slug": "bartacking-machine",
+    "family": "Bartacking Machines",
+    "use": "Reinforcement stitches",
+    "name": "Ordinary & Electronic Bartacking Machines",
+    "lead": "Reinforce the points that face repeated stress.",
+    "overview": "Bartacking machines form short reinforcing stitches in selected garment areas. The catalogue offers ordinary and electronic configurations.",
+    "features": [
+      "Dedicated reinforcement stitching",
+      "Ordinary and electronic variants",
+      "Concentrated bartack stitch formation"
+    ],
+    "specs": [
+      [
+        "Brand",
+        "FDM"
+      ],
+      [
+        "FD 1850",
+        "Ordinary; 1,400 rpm"
+      ],
+      [
+        "FD 430D",
+        "Electronic; 2,700 rpm"
+      ]
+    ],
+    "applications": [
+      "Pocket openings",
+      "Belt loops",
+      "Garment reinforcement points"
+    ],
+    "models": [
+      "FD 1850",
+      "FD 430D"
+    ],
+    "image": "/images/ordinary-electronic-bartacking-machines.webp",
+    "width": 1024,
+    "height": 1024,
+    "application": "Specialised operations"
+  },
+  {
+    "slug": "electronic-hole-machine",
+    "family": "Buttonhole Machines",
+    "use": "Stitched button openings",
+    "name": "Buttonhole & Electronic Buttonhole Machines",
+    "lead": "Specialised stitching for button openings.",
+    "overview": "These machines stitch buttonholes for apparel. The original FDM catalogue includes a standard buttonhole machine and a direct-drive electronic version.",
+    "features": [
+      "Dedicated buttonhole operation",
+      "Standard and electronic variants",
+      "Direct drive on FD 1790"
+    ],
+    "specs": [
+      [
+        "Brand",
+        "FDM"
+      ],
+      [
+        "FD 781",
+        "Buttonhole; 3,600 rpm"
+      ],
+      [
+        "FD 1790",
+        "Electronic direct drive; 4,200 rpm"
+      ]
+    ],
+    "applications": [
+      "Shirts",
+      "Blouses",
+      "Uniforms with button closures"
+    ],
+    "models": [
+      "FD 781",
+      "FD 1790"
+    ],
+    "image": "/images/electronic-buttonhole-machines.webp",
+    "width": 1024,
+    "height": 1024,
+    "application": "Specialised operations"
+  },
+  {
+    "slug": "snap-attaching-machine",
+    "family": "Snap Attaching Machines",
+    "use": "Press-button fastening",
+    "name": "Snap Attaching Machines",
+    "lead": "Attach press-button fasteners with the right equipment.",
+    "overview": "Snap attaching machines fit snap fasteners to suitable garments and fabric products. The catalogue includes electric and pneumatic configurations.",
+    "features": [
+      "Dedicated snap-fastener attachment",
+      "Electric variants",
+      "Pneumatic variant"
+    ],
+    "specs": [
+      [
+        "Brand",
+        "FDM"
+      ],
+      [
+        "FD 808",
+        "220 V; 400 W"
+      ],
+      [
+        "FD 818",
+        "180–240 V; 550/750 W"
+      ],
+      [
+        "FD 2808",
+        "0.4–0.6 MPa air pressure"
+      ]
+    ],
+    "applications": [
+      "Press-button garment closures",
+      "Snap-fastener attachment to compatible fabrics"
+    ],
+    "models": [
+      "FD 808",
+      "FD 818",
+      "FD 2808"
+    ],
+    "image": "/images/snap-attaching-machines.webp",
+    "width": 1024,
+    "height": 1024,
+    "application": "Specialised operations"
+  },
+  {
+    "slug": "back-latch-sewing-machine",
+    "family": "Back Latch Sewing Machine",
+    "use": "Specialised thread handling",
+    "name": "Computerized Back Latch Sewing Machine",
+    "lead": "Specialised thread handling with computerized controls.",
+    "overview": "A back-latch sewing machine with pneumatic trimming and foot lifting. Its operation panel and fabric-related speed adjustment support specialised sewing tasks.",
+    "features": [
+      "Back-latch thread handling",
+      "Pneumatic trimmer and foot lifter",
+      "3.2-inch operation panel",
+      "Oil-level display and warning"
+    ],
+    "specs": [
+      [
+        "Brand / model",
+        "FDM FD-S90PD-4BK"
+      ],
+      [
+        "Needles / threads",
+        "2 / 4"
+      ],
+      [
+        "Operation panel",
+        "3.2 inches"
+      ],
+      [
+        "Trimming / foot lift",
+        "Pneumatic"
+      ]
+    ],
+    "applications": [
+      "Specialised overlock operations",
+      "Seam-start thread handling"
+    ],
+    "models": [
+      "FD-S90PD-4BK"
+    ],
+    "image": "/images/back-latch-sewing-machine.webp",
+    "width": 717,
+    "height": 470,
+    "application": "Specialised operations"
+  },
+  {
+    "slug": "needle-detector",
+    "family": "Needle Detector",
+    "use": "Garment inspection",
+    "name": "Conveyor Needle Detector",
+    "lead": "Support garment inspection before dispatch.",
+    "overview": "A conveyor inspection machine intended to identify ferrous contamination such as broken needle fragments. Detection depends on the material, setup and inspection procedure.",
+    "features": [
+      "Conveyor-based inspection",
+      "Audible and visual alerts",
+      "Stop and return function described by supplier"
+    ],
+    "specs": [
+      [
+        "Brand / model",
+        "FDM FD 670 C"
+      ],
+      [
+        "Detection width / height",
+        "600 / 100 mm"
+      ],
+      [
+        "Catalogue detection ability",
+        "0.8 mm iron ball"
+      ],
+      [
+        "Belt speed",
+        "40 m/min"
+      ],
+      [
+        "Supply / weight",
+        "AC 110–220 V, 50/60 Hz; 160 kg"
+      ]
+    ],
+    "applications": [
+      "Broken-needle inspection",
+      "Garment quality-control stations"
+    ],
+    "models": [
+      "FD 670 C"
+    ],
+    "image": "/images/needle-detector.webp",
+    "width": 1024,
+    "height": 1024,
+    "application": "Inspection"
+  },
+  {
+    "slug": "fusing-machine",
+    "family": "Fusing Machines",
+    "use": "Interlining bonding",
+    "name": "Fusing Machines",
+    "lead": "Bond fabric and interlining with controlled heat and pressure.",
+    "overview": "Fusing machines apply heat and pressure to bond compatible fusible interlining to fabric. Choose the required working width for the garment component.",
+    "features": [
+      "Belt-based fusing",
+      "Controlled heating and pressure",
+      "Three catalogue widths"
+    ],
+    "specs": [
+      [
+        "Brand",
+        "FDM"
+      ],
+      [
+        "FD 450",
+        "450 mm width; 4.5 kW heating"
+      ],
+      [
+        "FD 500",
+        "500 mm width; 5 kW heating"
+      ],
+      [
+        "FD 600",
+        "600 mm width; 6 kW heating"
+      ]
+    ],
+    "applications": [
+      "Shirt collars",
+      "Cuffs",
+      "Garment interlining"
+    ],
+    "models": [
+      "FD 450",
+      "FD 500",
+      "FD 600"
+    ],
+    "image": "/images/fusing-machine.webp",
+    "width": 1024,
+    "height": 1024,
+    "application": "Preparation"
+  },
+  {
+    "slug": "thread-trimming-machine",
+    "family": "Thread Trimming Machines",
+    "use": "Loose-thread removal",
+    "name": "Thread Trimming Machines",
+    "lead": "Remove loose threads for a neater finish.",
+    "overview": "Thread trimming equipment removes excess threads during garment finishing. The original catalogue shows configurations for woven and knitted fabrics.",
+    "features": [
+      "Dedicated loose-thread removal",
+      "Woven and knit configurations",
+      "Automatic lubrication described on supplier page"
+    ],
+    "specs": [
+      [
+        "Brand",
+        "FDM"
+      ],
+      [
+        "Woven group",
+        "FD 26-1 / FD 26-3"
+      ],
+      [
+        "Knit group",
+        "FD 22 C / FD 32"
+      ],
+      [
+        "Catalogue supply",
+        "110/220 V; 50/60 Hz"
+      ]
+    ],
+    "applications": [
+      "Garment finishing",
+      "Loose-thread removal",
+      "Post-sewing inspection preparation"
+    ],
+    "models": [
+      "FD 26-1",
+      "FD 26-3",
+      "FD 22 C",
+      "FD 32"
+    ],
+    "image": "/images/thread-trimming-machines.webp",
+    "width": 1024,
+    "height": 1024,
+    "application": "Finishing"
+  },
+  {
+    "slug": "stitch-machine",
+    "family": "Leather Stitch Machine",
+    "use": "Leather stitching",
+    "name": "FDM Leather Stitch Machine",
+    "lead": "Specialised sewing for leather work.",
+    "overview": "An industrial sewing machine intended for leather stitching. Discuss the material thickness and required seam with the supplier before selecting the machine.",
+    "features": [
+      "Dedicated leather-stitching application",
+      "Industrial machine configuration",
+      "Presser foot lift for material handling"
+    ],
+    "specs": [
+      [
+        "Brand / model",
+        "FDM FD 5318"
+      ],
+      [
+        "Catalogue speed",
+        "2,000 spm"
+      ],
+      [
+        "Presser foot lift",
+        "6–13 mm"
+      ]
+    ],
+    "applications": [
+      "Compatible leather components",
+      "Leather seam stitching"
+    ],
+    "models": [
+      "FD 5318"
+    ],
+    "image": "/images/fdm-leather-stitch-machine.webp",
+    "width": 1024,
+    "height": 1024,
+    "application": "Stitching"
+  },
+  {
+    "slug": "rib-cutting-machine",
+    "family": "Rib Cutting Machines",
+    "use": "Fabric-strip preparation",
+    "name": "Rib Cutting Machines",
+    "lead": "Prepare fabric strips for ribbing and binding.",
+    "overview": "Rib cutting machines cut fabric into strips for garment preparation. The catalogue includes single-knife and double-knife configurations.",
+    "features": [
+      "Single-knife and double-knife options",
+      "Dedicated fabric-strip cutting",
+      "Multiple catalogue configurations"
+    ],
+    "specs": [
+      [
+        "Brand",
+        "FDM"
+      ],
+      [
+        "FD 801 / FD 933",
+        "Single knife"
+      ],
+      [
+        "FD 802",
+        "Double knife"
+      ],
+      [
+        "Catalogue speed / power",
+        "1,400 rpm; 400 W"
+      ],
+      [
+        "Supply",
+        "220 V; 50/60 Hz"
+      ]
+    ],
+    "applications": [
+      "Neckband preparation",
+      "Rib fabric strips",
+      "Garment binding preparation"
+    ],
+    "models": [
+      "FD 801",
+      "FD 933",
+      "FD 802"
+    ],
+    "image": "/images/rib-cutting-machines.webp",
+    "width": 1024,
+    "height": 1024,
+    "application": "Preparation"
+  },
+  {
+    "slug": "smocking-machine",
+    "family": "Smocking Machine",
+    "use": "Decorative gathered stitching",
+    "name": "Multi Needle Smocking Machine",
+    "lead": "Create decorative gathered stitching.",
+    "overview": "A multi-needle machine for decorative smocking and gathered fabric patterns. Different needle counts support different pattern requirements.",
+    "features": [
+      "Multi-needle operation",
+      "Decorative smocking patterns",
+      "Three needle-count configurations"
+    ],
+    "specs": [
+      [
+        "Brand",
+        "FDM"
+      ],
+      [
+        "FD 1433 PSM",
+        "33 needles"
+      ],
+      [
+        "FD 1425 PSM",
+        "25 needles"
+      ],
+      [
+        "FD 1412 PSM",
+        "12 needles"
+      ],
+      [
+        "Catalogue speed",
+        "2,000 rpm"
+      ]
+    ],
+    "applications": [
+      "Decorative garment panels",
+      "Gathered fabric designs",
+      "Smocking operations"
+    ],
+    "models": [
+      "FD 1433 PSM",
+      "FD 1425 PSM",
+      "FD 1412 PSM"
+    ],
+    "image": "/images/multi-needle-smocking-machine.webp",
+    "width": 1024,
+    "height": 1024,
+    "application": "Specialised operations"
+  },
+  {
+    "slug": "cone-winding-machine",
+    "family": "Cone Winding Machines",
+    "use": "Thread preparation",
+    "name": "Cone Winding Machines",
+    "lead": "Prepare thread for the next production stage.",
+    "overview": "Cone winding machines transfer thread onto spools or cones. The original catalogue offers analog and digital configurations.",
+    "features": [
+      "Analog and digital options",
+      "Multiple spool configurations",
+      "Dedicated thread winding"
+    ],
+    "specs": [
+      [
+        "Brand",
+        "FDM"
+      ],
+      [
+        "FD 04",
+        "Analog; 4 spools; 100 W; 35 kg"
+      ],
+      [
+        "FD 201",
+        "Digital; 2 spools; 80 W; 20 kg"
+      ],
+      [
+        "Supply",
+        "220 V; 50/60 Hz"
+      ]
+    ],
+    "applications": [
+      "Sewing thread preparation",
+      "Spool and cone winding"
+    ],
+    "models": [
+      "FD 04",
+      "FD 201"
+    ],
+    "image": "/images/cone-winding-machines.webp",
+    "width": 1024,
+    "height": 1024,
+    "application": "Preparation"
+  }
+]

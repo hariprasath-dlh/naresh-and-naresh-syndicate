@@ -1,6 +1,11 @@
 "use client";
 import { useEffect, useState, useRef } from "react";
+import sewing from "../data/sewing.json";
 import { products } from "../data/site";
+const searchableProducts = products.map(product => {
+  const machine = sewing.find(m => product.url === "/sewing-machines/" + m.slug);
+  return machine ? {...product, name: machine.name, aliases: product.name + " " + product.aliases} : product;
+});
 export function useMotion() {
   const ref = useRef<HTMLDivElement>(null),
     [paused, pause] = useState(false),
@@ -154,7 +159,7 @@ export function Search() {
     return () => clearTimeout(t);
   }, [focus, q]);
   const terms = q.toLowerCase().trim().split(/\s+/);
-  const matches = products.filter((p) =>
+  const matches = searchableProducts.filter((p) =>
     terms.every((t) =>
       (p.name + " " + p.category + " " + p.aliases).toLowerCase().includes(t),
     ),

@@ -2,7 +2,7 @@
   {
     "name": "Sewing Machines",
     "category": "Sewing Machines",
-    "image": "/images/slides/slide-1.jpg",
+    "image": "/images/single-needle-direct-drive-ubt-lockstitch.webp",
     "url": "/sewing-machines",
     "aliases": ""
   },
@@ -30,142 +30,142 @@
   {
     "name": "Lock Stitch Machine",
     "category": "Sewing Machines",
-    "image": "/images/home/singer-machine.jpg",
+    "image": "/images/single-needle-direct-drive-ubt-lockstitch.webp",
     "url": "/sewing-machines/lock-stitch-machine",
     "aliases": "lockstitch singer"
   },
   {
     "name": "Overlock Machine",
     "category": "Sewing Machines",
-    "image": "/images/home/overlock-machine.jpg",
+    "image": "/images/overlock-machines.webp",
     "url": "/sewing-machines/overlock-machine",
-    "aliases": "lockstitch singer"
+    "aliases": "lockstitch singer High Speed Overlock Sewing Machines Overlock Machines FD 737 FD 747 FD 757 FD 767"
   },
   {
     "name": "Flatlock Machine",
     "category": "Sewing Machines",
-    "image": "/images/home/flatlock-machine.jpg",
+    "image": "/images/flatlock-machines.webp",
     "url": "/sewing-machines/flatlock-machine",
-    "aliases": "lockstitch singer"
+    "aliases": "lockstitch singer Flatlock Machines – Flatbed / Cylinderbed Flatlock Machines FD 500-D FD 600-D"
   },
   {
     "name": "Placket Machine",
     "category": "Sewing Machines",
-    "image": "/images/home/placket-machine.jpg",
+    "image": "/images/shirt-front-placket-machine.webp",
     "url": "/sewing-machines/placket-machine",
-    "aliases": ""
+    "aliases": " Shirt Front Placket Machine Placket Machine FD 1404-PSF"
   },
   {
     "name": "Bartacking Machine",
     "category": "Sewing Machines",
-    "image": "/images/home/bartacking-machine.jpg",
+    "image": "/images/ordinary-electronic-bartacking-machines.webp",
     "url": "/sewing-machines/bartacking-machine",
-    "aliases": ""
+    "aliases": " Ordinary & Electronic Bartacking Machines Bartacking Machines FD 1850 FD 430D"
   },
   {
     "name": "Electronic Hole Machine",
     "category": "Sewing Machines",
-    "image": "/images/home/electronic-hole-machine.jpg",
+    "image": "/images/electronic-buttonhole-machines.webp",
     "url": "/sewing-machines/electronic-hole-machine",
-    "aliases": ""
+    "aliases": " Buttonhole & Electronic Buttonhole Machines Buttonhole Machines FD 781 FD 1790"
   },
   {
     "name": "Snap Attaching Machine",
     "category": "Sewing Machines",
-    "image": "/images/home/snap-attaching-machine.jpg",
+    "image": "/images/snap-attaching-machines.webp",
     "url": "/sewing-machines/snap-attaching-machine",
-    "aliases": ""
+    "aliases": " Snap Attaching Machines Snap Attaching Machines FD 808 FD 818 FD 2808"
   },
   {
     "name": "Needle Detector",
     "category": "Sewing Machines",
-    "image": "/images/home/needle-detector.jpg",
+    "image": "/images/needle-detector.webp",
     "url": "/sewing-machines/needle-detector",
-    "aliases": ""
+    "aliases": " Conveyor Needle Detector Needle Detector FD 670 C"
   },
   {
     "name": "Fusing Machine",
     "category": "Sewing Machines",
-    "image": "/images/home/fusing-machine.jpg",
+    "image": "/images/fusing-machine.webp",
     "url": "/sewing-machines/fusing-machine",
-    "aliases": ""
+    "aliases": " Fusing Machines Fusing Machines FD 450 FD 500 FD 600"
   },
   {
     "name": "Thread Trimming Machine",
     "category": "Sewing Machines",
-    "image": "/images/home/thread-trimming-machine.jpg",
+    "image": "/images/thread-trimming-machines.webp",
     "url": "/sewing-machines/thread-trimming-machine",
-    "aliases": ""
+    "aliases": " Thread Trimming Machines Thread Trimming Machines FD 26-1 FD 26-3 FD 22 C FD 32"
   },
   {
     "name": "Stitch Machine",
     "category": "Sewing Machines",
-    "image": "/images/home/stitch-machine.jpg",
+    "image": "/images/fdm-leather-stitch-machine.webp",
     "url": "/sewing-machines/stitch-machine",
-    "aliases": ""
+    "aliases": " FDM Leather Stitch Machine Leather Stitch Machine FD 5318"
   },
   {
     "name": "Rib Cutting Machine",
     "category": "Sewing Machines",
-    "image": "/images/home/rib-cutting-machine.jpg",
+    "image": "/images/rib-cutting-machines.webp",
     "url": "/sewing-machines/rib-cutting-machine",
-    "aliases": ""
+    "aliases": " Rib Cutting Machines Rib Cutting Machines FD 801 FD 933 FD 802"
   },
   {
     "name": "Smocking Machine",
     "category": "Sewing Machines",
-    "image": "/images/home/smocking-machine.jpg",
+    "image": "/images/multi-needle-smocking-machine.webp",
     "url": "/sewing-machines/smocking-machine",
-    "aliases": ""
+    "aliases": " Multi Needle Smocking Machine Smocking Machine FD 1433 PSM FD 1425 PSM FD 1412 PSM"
   },
   {
     "name": "Cone Winding Machine",
     "category": "Sewing Machines",
-    "image": "/images/home/cone-winding-machine.jpg",
+    "image": "/images/cone-winding-machines.webp",
     "url": "/sewing-machines/cone-winding-machine",
-    "aliases": ""
+    "aliases": " Cone Winding Machines Cone Winding Machines FD 04 FD 201"
   },
   {
     "name": "Single needle lockstitch computerized direct drive UBT machine",
     "category": "Sewing Machines",
-    "image": "/images/home/singer-machine.jpg",
+    "image": "/images/single-needle-direct-drive-ubt-lockstitch.webp",
     "url": "/sewing-machines/single-needle-lockstitch-computerized-direct-drive-ubt-machine",
-    "aliases": "lockstitch singer"
+    "aliases": "lockstitch singer Single Needle Computerized Direct Drive UBT Lockstitch Machine Lockstitch Machines FD 9600C"
   },
   {
     "name": "High speed edge cutting sewing machine.",
     "category": "Sewing Machines",
-    "image": "/images/home/singer-machine-2.jpg",
+    "image": "/images/high-speed-edge-cutting-sewing-machine.webp",
     "url": "/sewing-machines/high-speed-edge-cutting-sewing-machine",
-    "aliases": ""
+    "aliases": " High Speed Edge Cutting Sewing Machine Lockstitch Machines FD 5200"
   },
   {
     "name": "Single needle lockstitch sewing machine",
     "category": "Sewing Machines",
-    "image": "/images/home/singer-machine-1.jpg",
+    "image": "/images/single-needle-lockstitch-sewing-machine.webp",
     "url": "/sewing-machines/single-needle-lockstitch-sewing-machine",
-    "aliases": "lockstitch singer"
+    "aliases": "lockstitch singer Single Needle Lockstitch Sewing Machine Lockstitch Machines FD 8700 FD 8700D"
   },
   {
     "name": "High Speed Double Needle Lockstitch Machine - Fixed Bar / Split Bar",
     "category": "Sewing Machines",
-    "image": "/images/home/singer-machine-3.jpg",
+    "image": "/images/double-needle-lockstitch-machine.webp",
     "url": "/sewing-machines/high-speed-double-needle-lockstitch-machine-fixed-bar-split-bar",
-    "aliases": "lockstitch singer"
+    "aliases": "lockstitch singer High Speed Double Needle Lockstitch Machine Lockstitch Machines FD 842 FD 845"
   },
   {
     "name": "Chain stitch sewing machine",
     "category": "Sewing Machines",
-    "image": "/images/home/singer-machine-4.jpg",
+    "image": "/images/chain-stitch-sewing-machine.webp",
     "url": "/sewing-machines/chain-stitch-sewing-machine",
-    "aliases": ""
+    "aliases": " Chain Stitch Sewing Machine Lockstitch Machines FD 380-1 FD 380-2 FD 380-3"
   },
   {
     "name": "Back Latch Sewing Machine",
     "category": "Sewing Machines",
-    "image": "/images/home/back-latch-sewing-machine.jpeg",
+    "image": "/images/back-latch-sewing-machine.webp",
     "url": "/sewing-machines/back-latch-sewing-machine",
-    "aliases": ""
+    "aliases": " Computerized Back Latch Sewing Machine Back Latch Sewing Machine FD-S90PD-4BK"
   },
   {
     "name": "Vacuum Ironing Tables",

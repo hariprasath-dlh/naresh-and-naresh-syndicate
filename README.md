@@ -62,3 +62,10 @@ The homepage refinement passed the production build and Edge regression suite ac
 The pre-rendered About page is available at `/about-us`. Home and About share the supplier ribbon, review publication gate, footer and business entity. Keyboard users can Tab to each animation's motion toggle and press Space. Pointer hover or active touch pauses the ribbon, and reduced-motion mode shows all four supplier marks together.
 
 On the approved production domain cutover, configure a permanent redirect from the legacy company page `/about.php` to `/about-us` and verify the final canonical URL and sitemap. Preview builds retain noindex. The enquiry button opens the user's email client and the contact button leads to the footer.
+## Sewing showroom and enquiries
+
+The 19 product records in `data/sewing.json` retain the Word catalogue's features, model identifiers, specification rows and applications. The 15 family routes keep their existing URLs. The Lockstitch family links to five individual pages, including the original chain-stitch group. Confirm current catalogue values and configurations with the supplier before publication.
+
+The previous local Contact route was a placeholder. The legacy public site lists a third-party theme demo as the form action. The new form uses the business mailbox. By default it opens an editable draft in the visitor's email client. For direct submission, configure server-side RESEND_API_KEY and ENQUIRY_FROM_EMAIL for a verified sending domain. The server posts to the Resend emails endpoint with a fixed business recipient, reply-to address and idempotency key. An accepted provider response is distinct from delivery to an inbox. Email-app handoffs and provider errors do not trigger generate_lead. Verify sender ownership, delivery and spam controls before enabling public direct submission.
+
+Run `node scripts/verify-showroom.mjs` against the local production preview. The suite does not send live email.
