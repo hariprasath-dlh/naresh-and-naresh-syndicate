@@ -46,7 +46,7 @@
     "category": "Sewing Machines",
     "image": "/images/flatlock-machines.webp",
     "url": "/sewing-machines/flatlock-machine",
-    "aliases": "lockstitch singer Flatlock Machines – Flatbed / Cylinderbed Flatlock Machines FD 500-D FD 600-D"
+    "aliases": "lockstitch singer Flatlock Machines â€“ Flatbed / Cylinderbed Flatlock Machines FD 500-D FD 600-D"
   },
   {
     "name": "Placket Machine",
@@ -240,22 +240,15 @@
   {
     "name": "Cutting Table",
     "category": "Furniture",
-    "image": "/img/furnitures/4.jpg",
-    "url": "/furniture/cutting-table",
+    "image": "/images/CUTTING TABLE.webp",
+    "url": "/furniture#cutting-table",
     "aliases": ""
   },
   {
     "name": "Checking Table",
     "category": "Furniture",
-    "image": "/img/furnitures/2.jpg",
-    "url": "/furniture/checking-table",
-    "aliases": ""
-  },
-  {
-    "name": "Working Table",
-    "category": "Furniture",
-    "image": "",
-    "url": "/furniture/working-table",
+    "image": "/images/CHECKING TABLE.webp",
+    "url": "/furniture#checking-table",
     "aliases": ""
   },
   {
@@ -268,29 +261,29 @@
   {
     "name": "Butterfly Table",
     "category": "Furniture",
-    "image": "/img/furnitures/1.jpg",
-    "url": "/furniture/butterfly-table",
+    "image": "/images/BUTTERFLY TABLE.webp",
+    "url": "/furniture#butterfly-table",
     "aliases": ""
   },
   {
     "name": "Single Checking Table",
     "category": "Furniture",
-    "image": "/img/furnitures/3.jpg",
-    "url": "/furniture/single-checking-table",
+    "image": "/images/SINGLE CHECKING TABLE.webp",
+    "url": "/furniture#single-checking-table",
     "aliases": ""
   },
   {
     "name": "Bench",
     "category": "Furniture",
-    "image": "/img/furnitures/bench.jpg",
-    "url": "/furniture/bench",
+    "image": "/images/BENCH.webp",
+    "url": "/furniture#bench",
     "aliases": ""
   },
   {
     "name": "Stool",
     "category": "Furniture",
-    "image": "/img/furnitures/stool.jpg",
-    "url": "/furniture/stool",
+    "image": "/images/STOOL.webp",
+    "url": "/furniture#stool",
     "aliases": ""
   }
 ]

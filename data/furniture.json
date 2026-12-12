@@ -1,0 +1,50 @@
+[
+  {
+    "name": "Butterfly Table",
+    "id": "butterfly-table",
+    "description": "A workstation for garment production activities.",
+    "image": "/images/BUTTERFLY TABLE.webp",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "name": "Checking Table",
+    "id": "checking-table",
+    "description": "A dedicated surface for garment inspection.",
+    "image": "/images/CHECKING TABLE.webp",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "name": "Single Checking Table",
+    "id": "single-checking-table",
+    "description": "An individual workstation for garment checking.",
+    "image": "/images/SINGLE CHECKING TABLE.webp",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "name": "Cutting Table",
+    "id": "cutting-table",
+    "description": "A dedicated surface for fabric preparation and cutting.",
+    "image": "/images/CUTTING TABLE.webp",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "name": "Bench",
+    "id": "bench",
+    "description": "Seating for garment production workspaces.",
+    "image": "/images/BENCH.webp",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "name": "Stool",
+    "id": "stool",
+    "description": "Compact seating for individual workstations.",
+    "image": "/images/STOOL.webp",
+    "width": 1024,
+    "height": 1024
+  }
+]

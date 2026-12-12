@@ -107,7 +107,7 @@ export function Nav() {
                 </div>
               </div>
             ) : (
-              <a key={c.url} href={c.url}>
+              <a key={c.url} {...active(c.url)} href={c.url}>
                 {c.name}
               </a>
             ),
