@@ -67,7 +67,7 @@ export function Nav() {
             Home
           </a>
           <a {...active("/about-us")} href="/about-us">About Us</a>
-          <a href="/our-service">Our Service</a>
+          <a {...active("/our-service")} href="/our-service">Our Service</a>
           {categories.map((c, i) =>
             i < 2 ? (
               <div

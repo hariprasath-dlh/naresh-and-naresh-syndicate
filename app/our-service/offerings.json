@@ -1,0 +1,93 @@
+[
+  {
+    "id": "garment-machinery",
+    "name": "Garment Machinery",
+    "line": "The right machines for your production needs.",
+    "paragraphs": [
+      "Explore our range of industrial and domestic sewing machines, cutting machines and supporting equipment for garment production.",
+      "We provide machinery sales and service support across a range of equipment used in the garment industry."
+    ],
+    "listHeading": "Our range includes:",
+    "items": [
+      "Industrial Sewing Machines",
+      "Domestic Sewing Machines",
+      "Cutting Machines",
+      "Motors & Servo Motors",
+      "Stabilizers",
+      "UT Boards",
+      "Air Compressors"
+    ],
+    "buttons": [
+      "Explore Machinery",
+      "Enquire Now"
+    ]
+  },
+  {
+    "id": "ironing-equipment",
+    "name": "Ironing Equipment",
+    "line": "A better finish starts with the right equipment.",
+    "paragraphs": [
+      "Find ironing and steam equipment suited to different garment finishing requirements.",
+      "Our product range includes steam generators, ironing tables, boilers and equipment used for pressing and stain removal."
+    ],
+    "listHeading": "Our range includes:",
+    "items": [
+      "Portable Steam Generators",
+      "Automatic Steam Generators",
+      "Vacuum Ironing Tables",
+      "Stain Removing Equipment",
+      "Steam Boilers",
+      "Oil Fired Boilers",
+      "Iron Boxes"
+    ],
+    "buttons": [
+      "Explore Ironing Equipment",
+      "Enquire Now"
+    ]
+  },
+  {
+    "id": "machine-spares-service",
+    "name": "Machine Spares & Service",
+    "line": "Every part plays an important role.",
+    "paragraphs": [
+      "Find spare parts and accessories for your industrial and domestic sewing machines.",
+      "As a wholesale and retail supplier in Tiruppur, Naresh & Naresh Syndicate caters to individual machinery requirements and business purchasing needs.",
+      "We also provide technical service support to help customers address machinery-related difficulties."
+    ],
+    "listHeading": "What we offer:",
+    "items": [
+      "Industrial Sewing Machine Spares",
+      "Domestic Sewing Machine Spares",
+      "Sewing Machine Accessories",
+      "Wholesale Supply",
+      "Retail Supply",
+      "Technical Service Support"
+    ],
+    "buttons": [
+      "Enquire About Spare Parts",
+      "Request Service"
+    ]
+  },
+  {
+    "id": "garment-furniture",
+    "name": "Garment Furniture",
+    "line": "Practical furniture for productive workspaces.",
+    "paragraphs": [
+      "Organise your garment production workspace with furniture suited to cutting, checking and everyday factory operations.",
+      "We supply a range of garment industry furniture for different production and workplace requirements."
+    ],
+    "listHeading": "Our range includes:",
+    "items": [
+      "Butterfly Tables",
+      "Cutting Tables",
+      "Checking Tables",
+      "Single Checking Tables",
+      "Benches",
+      "Stools"
+    ],
+    "buttons": [
+      "Explore Garment Furniture",
+      "Enquire Now"
+    ]
+  }
+]

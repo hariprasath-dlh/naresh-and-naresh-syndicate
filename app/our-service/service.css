@@ -1,0 +1,46 @@
+.service-page.wrap, body:has(.service-page) header.wrap, body:has(.service-page) .foot.wrap {width:92%;max-width:1800px}
+.service-page h2 {font-size:clamp(34px,3.8vw,64px)}
+.service-intro,.service-support {display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(20px,4vw,70px);align-items:center}
+.service-intro h1 {margin-bottom:10px}
+.service-intro h2 {max-width:22ch}
+.service-dial {width:min(100%,500px);aspect-ratio:1.5;position:relative;justify-self:center;display:grid;place-items:center}
+.dial-rings {position:absolute;width:52%;height:auto;stroke:#b8b8b0;stroke-width:1.2}
+.dial-ticks,.dial-marker {transform-origin:center;animation:service-turn 52s linear infinite}
+.dial-marker {stroke:var(--gold);stroke-width:3;animation-direction:reverse}
+.dial-core {width:20%;aspect-ratio:1;display:grid;place-items:center;background:var(--ink);color:white;border-radius:24%;font:600 clamp(30px,4.5vw,64px)/1 "Barlow Condensed",sans-serif;box-shadow:0 5px 12px #2828281c;animation:service-float 6s ease-in-out infinite}
+.dial-core span {animation:service-count .2s ease-out}
+.dial-label {position:absolute;background:white;font-weight:650;font-size:clamp(10px,1.05vw,14px);line-height:1.4;padding:3px 4px;text-align:center}
+.dial-label::before {content:"";display:inline-block;width:5px;height:5px;border-radius:50%;background:#c5c5c0;margin-right:4px}
+.dial-label[data-active=true]::before {background:var(--gold)}
+.dial-side-0 {top:3%}.dial-side-2 {bottom:3%}.dial-side-1 {right:0}.dial-side-3 {left:0}
+.service-dial[data-running=false] :is(.dial-rings circle,.dial-core,.dial-core span){animation-play-state:paused}
+@keyframes service-turn {to{transform:rotate(360deg)}}
+@keyframes service-float {50%{transform:translate(var(--nudge,0px),-3px)}}
+@keyframes service-count {from{opacity:.35;transform:translateY(2px)}}
+.service-jumps {position:static;display:flex;flex-wrap:wrap;gap:8px;width:auto;margin:18px 0;padding:0;border-radius:0;background:none;color:var(--ink)}
+.service-jumps a {display:inline-flex;min-height:44px;align-items:center;gap:9px;padding:7px 13px;border:1px solid var(--line);border-radius:5px;font-size:13px;font-weight:650}
+.service-jumps small {color:#73600c}
+.service-stack {display:grid;gap:18px;isolation:isolate}
+.index-card {position:sticky;align-self:start;top:var(--pin,auto);scroll-margin-top:10px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(16px,3vw,52px);padding:clamp(18px,2.8vw,42px);background:white;border:1px solid #a9a9a3;border-radius:10px;box-shadow:0 4px 14px #2828280e}
+.index-number {font:600 clamp(50px,6.8vw,108px)/.9 "Barlow Condensed",sans-serif}
+.index-number span {color:var(--gold);-webkit-text-stroke:.5px #91750a}
+.index-detail {display:grid;grid-template-columns:1fr 1fr;gap:clamp(16px,3vw,50px);padding-block:16px;border-top:1px solid var(--line);margin-top:14px;transition:border-color .25s}
+.index-detail p:first-child {margin-top:0}
+.index-detail h3 {font-size:24px}
+.index-detail ul {display:grid;grid-template-columns:1fr 1fr;gap:6px 18px;padding-left:17px;font-size:14px;line-height:1.5;margin:10px 0}
+.index-actions {display:flex;flex-wrap:wrap;gap:8px}
+.index-actions .btn {margin:0;min-height:44px;transition:transform .2s}
+.index-actions .btn+ .btn {background:white;color:var(--ink);border:1px solid var(--line)}
+.index-body h2 {transition:transform .2s}
+@media(hover:hover) and (pointer:fine){.index-card:hover .index-detail {border-color:var(--gold)}.index-card:hover h2{transform:translateX(2px)}.index-actions .btn:hover{transform:translateY(-2px)}}
+.support-year {justify-self:center;text-align:center}
+.support-year strong {display:inline-block;font:600 clamp(84px,10vw,154px)/1 "Barlow Condensed",sans-serif;border-bottom:3px solid var(--gold);text-shadow:2px 3px #eee}
+.support-year ul {display:flex;gap:6px;flex-wrap:wrap;justify-content:center;list-style:none;padding:0}.support-year li {border:1px solid var(--line);padding:5px 9px;border-radius:4px;font-size:12px}
+.service-enquiry {padding-inline:clamp(18px,4vw,65px);border-radius:10px;background:var(--ink);color:white;margin-bottom:28px}
+.service-enquiry p {color:white}.service-enquiry .btn {background:var(--gold);color:var(--ink)}
+.service-stack:has(a:focus-visible) .index-card {position:relative;top:auto}
+@media(min-width:681px) and (max-width:950px){.index-detail{grid-template-columns:1fr 1fr}.index-detail ul{grid-template-columns:1fr}}
+@media(max-width:680px){.service-intro,.service-support,.index-detail{grid-template-columns:1fr}.service-dial{max-width:380px}.index-card{grid-template-columns:minmax(0,1fr);gap:10px}.index-number{font-size:42px}.index-detail ul{gap:4px 12px}.service-jumps{display:grid;grid-template-columns:1fr 1fr}.service-jumps a{padding:7px;font-size:12px}.support-year{justify-self:start;text-align:left}.service-support ul{justify-content:flex-start}}
+@media(max-width:380px){.index-detail ul{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.index-card{position:relative;top:auto}}
+@media(prefers-reduced-motion:no-preference){html:has(.service-page){scroll-behavior:smooth}}

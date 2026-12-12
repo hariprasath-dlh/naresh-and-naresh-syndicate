@@ -4,7 +4,7 @@ import { Nav } from "../../components/Nav";
 const routes = Object.fromEntries([
   ...products.map((p) => [p.url, p.name]),
   ["/about-us", "About Us"],
-  ["/our-service", "Our Service"],
+  ["/contact", "Contact"],
 ]);
 type Props = { params: Promise<{ path: string[] }> };
 export async function generateMetadata({ params }: Props) {
