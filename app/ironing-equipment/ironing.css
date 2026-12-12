@@ -1,0 +1,20 @@
+.iron-showroom .iron-lead {font-size:clamp(20px,2vw,30px);color:var(--ink);font-weight:650;margin-bottom:6px}
+.equipment-gallery {display:flex;gap:2px;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--line);margin-top:22px}
+.equipment-panel {display:flex;flex-direction:column;min-width:0;flex:1 1 0;padding:clamp(12px,1.5vw,24px);background:white;transition:flex-grow .45s ease,box-shadow .25s;animation:panel-in .35s both}
+.equipment-panel:nth-child(2){animation-delay:40ms}.equipment-panel:nth-child(3){animation-delay:80ms}.equipment-panel:nth-child(4){animation-delay:120ms}
+.equipment-panel[data-open=true]{flex-grow:2.3;box-shadow:inset 0 3px var(--gold),0 2px 16px #28282810}
+.equipment-panel h3 button {font:inherit;display:block;width:100%;text-align:left;min-height:44px;padding:0}
+.equipment-panel h3 small {display:block;font:600 12px/1.6 "Manrope Variable",sans-serif;color:#655f51}
+.equipment-photo {display:grid;place-items:center;width:100%;height:clamp(150px,17vw,258px);padding:8px 0}
+.equipment-photo img {height:100%;width:100%;min-height:0;object-fit:contain;transition:transform .28s}
+.equipment-panel[data-open=false] img {transform:scale(.84)}
+.equipment-panel p {font-size:14px;margin:.5em 0}.equipment-panel .btn {min-height:44px}
+.iron-editorial {display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(20px,6vw,100px)}
+.iron-editorial header {padding:0}.iron-editorial article {padding:18px 0;border-top:1px solid var(--line)}
+.iron-editorial article:first-child {border-top:2px solid var(--gold)}.iron-editorial li {font-size:15px;line-height:1.7;margin:6px 0}
+@keyframes panel-in{from{opacity:.65;translate:0 5px}to{opacity:1;translate:0 0}}
+@supports(animation-timeline:view()){.iron-editorial article{animation:panel-in linear both;animation-timeline:view();animation-range:entry 0% entry 90%}}
+@media(hover:hover){.equipment-panel[data-open=true] .equipment-photo:hover img{transform:translateY(-4px)}.iron-editorial .btn:hover{transform:translateY(-2px)}}
+@media(max-width:900px){.equipment-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.equipment-panel:not([data-open=true]) .equipment-photo{height:115px}.iron-editorial{grid-template-columns:1fr}}
+@media(max-width:580px){.equipment-gallery{grid-template-columns:minmax(0,1fr)}.equipment-panel[data-open=false] .equipment-photo{display:none}.equipment-panel h3 button{display:flex;align-items:center;gap:12px}.equipment-panel[data-open=true] .equipment-photo{height:190px}}
+@media(prefers-reduced-motion:reduce){.equipment-gallery *,.iron-editorial *{animation:none!important;transition:none!important}}

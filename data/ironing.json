@@ -1,0 +1,198 @@
+{
+  "meta": {
+    "title": "Industrial Ironing Equipment in Tiruppur | Naresh & Naresh Syndicate",
+    "description": "Explore vacuum ironing tables, stain removing equipment, steam generators and oil-fired boilers for garment finishing in Tiruppur. Enquire for details."
+  },
+  "items": [
+    {
+      "slug": "vacuum-ironing-table",
+      "name": "Vacuum Ironing Table",
+      "image": "/images/vacuum-ironing-table.webp",
+      "width": 1024,
+      "height": 1024,
+      "card": "Suction-assisted pressing for a neat garment finish.",
+      "lead": "A smoother finish, one garment at a time.",
+      "overview": "A vacuum ironing table combines a pressing surface with suction to help remove excess steam and moisture from fabric during ironing. It supports a neat, well-pressed finish and provides a dedicated workstation for garment finishing operations.",
+      "features": [
+        "Centrifugal suction: Draws air through the pressing surface to assist moisture removal during garment finishing.",
+        "Moisture and heat management: Helps reduce residual dampness and heat after steam pressing, supporting a smooth finish.",
+        "Powder-coated construction: A protective surface coating helps resist corrosion during regular use.",
+        "Low-noise design: The catalogue describes a suction system designed for quieter working conditions.",
+        "Detachable construction: Designed to simplify handling, transportation and installation of the table."
+      ],
+      "specs": [
+        [
+          "Equipment type",
+          "Vacuum-assisted ironing table"
+        ],
+        [
+          "Suction mechanism",
+          "Centrifugal suction"
+        ],
+        [
+          "Surface finish",
+          "Powder-coated construction"
+        ],
+        [
+          "Assembly",
+          "Detachable design"
+        ]
+      ],
+      "details": "Enquire for table dimensions, motor rating, electrical supply and suction capacity to select a table suitable for your workstation.",
+      "applications": [
+        "Garment finishing: Press stitched garments before final inspection, folding and packing.",
+        "Knitwear production: Finish T-shirts and other suitable knitted garments with fabric-appropriate pressing settings.",
+        "Woven garment production: Press shirts, uniforms and other suitable woven apparel.",
+        "Sample and tailoring units: Provide a dedicated surface for pressing garment samples and finished pieces."
+      ],
+      "support": "Discuss your table size, pressing workload and steam iron compatibility with our team before selecting equipment.",
+      "subject": "Product Enquiry – Vacuum Ironing Table",
+      "message": "I would like to enquire about the Vacuum Ironing Table. Please share available models, table dimensions, motor specifications and technical support details for my garment finishing requirements.",
+      "title": "Vacuum Ironing Tables in Tiruppur | Naresh & Naresh Syndicate",
+      "description": "Explore vacuum-assisted ironing tables for garment pressing and finishing. Enquire about table sizes, suction specifications and support in Tiruppur."
+    },
+    {
+      "slug": "stain-removing-equipment",
+      "name": "Stain Removing Equipment",
+      "image": "/images/stain-removing-equipment.webp",
+      "width": 1024,
+      "height": 1024,
+      "card": "Targeted spot cleaning for garment finishing.",
+      "lead": "Target the stain. Protect the finish.",
+      "overview": "Stain removing equipment, also known as garment spotting equipment, helps address localised marks on fabric during finishing and quality inspection. The original catalogue describes a cold-spotting system that applies cleaning agents through a spray gun, allowing operators to focus on the affected area.",
+      "features": [
+        "Cold spotting system: Uses a spotting gun to apply a suitable cleaning agent to the affected fabric area.",
+        "Targeted spray application: Concentrates cleaning on a specific mark rather than treating the entire garment.",
+        "Fabric-conscious treatment: Intended to limit unwanted colour changes, distortion and treatment marks when the correct process is used.",
+        "Component configuration: The original catalogue describes domestically made equipment with imported spare components; confirm the current configuration when enquiring."
+      ],
+      "specs": [
+        [
+          "Equipment type",
+          "Garment stain removing / spotting equipment"
+        ],
+        [
+          "Treatment method",
+          "Localised chemical spray cleaning"
+        ],
+        [
+          "Application system",
+          "Cold spotting gun"
+        ],
+        [
+          "Cleaning agent",
+          "Select according to fabric and manufacturer instructions"
+        ]
+      ],
+      "details": "Enquire for gun configuration, compressed-air requirements, electrical rating, compatible cleaning agents and workstation dimensions.",
+      "applications": [
+        "Garment quality inspection: Address suitable localised marks identified during final checking.",
+        "Production finishing: Treat compatible fabric stains before pressing and packing.",
+        "Sample departments: Assist in preparing garment samples for presentation and review.",
+        "Textile care workstations: Support spot-cleaning tasks where fabric and cleaning agent are compatible."
+      ],
+      "support": "Share your fabric type, stain type and expected workload with our team. Follow the equipment manufacturer's instructions and cleaning-agent safety requirements; results depend on the stain, fabric and treatment method.",
+      "subject": "Product Enquiry – Stain Removing Equipment",
+      "message": "I would like to enquire about Stain Removing Equipment for garment finishing. Please share available configurations, compatible cleaning methods, utility requirements and technical support details.",
+      "title": "Garment Stain Removing Equipment in Tiruppur | Naresh & Naresh Syndicate",
+      "description": "Discover garment spotting equipment for targeted stain treatment. Enquire about cold spotting systems, compatible cleaning methods and technical support."
+    },
+    {
+      "slug": "steam-generator",
+      "name": "Steam Generator",
+      "image": "/images/steam-generator.webp",
+      "width": 1024,
+      "height": 1024,
+      "card": "Steam supply for compatible pressing equipment.",
+      "lead": "Steam for a professional garment finish.",
+      "overview": "A steam generator supplies steam to compatible ironing and pressing equipment, helping relax fabric creases during finishing. Naresh & Naresh Syndicate's original catalogue identifies portable and automatic steam generator options for different pressing workstation requirements.",
+      "features": [
+        "Steam supply for pressing: Supports compatible steam irons and garment finishing equipment.",
+        "Low-water alert: The original catalogue lists an audible buzzer to indicate a low water condition.",
+        "Visual water gauge: Allows the operator to check the water level using a visible indicator.",
+        "Protective outer finish: Powder-coated outer construction is designed to resist corrosion.",
+        "Portable and automatic options: Both types are listed by the company; confirm current models and included accessories."
+      ],
+      "specs": [
+        [
+          "Equipment type",
+          "Steam generator for garment pressing"
+        ],
+        [
+          "Catalogue variants",
+          "Portable and automatic"
+        ],
+        [
+          "Low-water indication",
+          "Audible buzzer, as listed in original catalogue"
+        ],
+        [
+          "Water level indication",
+          "Visual gauge, as listed in original catalogue"
+        ],
+        [
+          "Outer frame",
+          "Powder-coated finish"
+        ]
+      ],
+      "details": "Enquire for steam output, working pressure, water capacity, power supply, heating rating and compatible steam irons. Confirm which indicators and accessories are included with the selected model.",
+      "applications": [
+        "Garment pressing stations: Supply steam for compatible irons used in daily finishing operations.",
+        "Knitwear finishing: Assist crease removal on suitable knitted garments using appropriate pressing settings.",
+        "Shirt and uniform production: Support pressing and presentation of finished woven apparel.",
+        "Sample and tailoring departments: Provide steam for suitable small-scale pressing workstations, depending on generator capacity."
+      ],
+      "support": "Tell us the number of pressing stations and expected workload so we can discuss generator configurations, utility requirements and compatible accessories.",
+      "subject": "Product Enquiry – Steam Generator",
+      "message": "I would like to enquire about a Steam Generator for garment pressing. Please share available portable or automatic models, steam capacity, working pressure, power requirements and technical support details.",
+      "title": "Industrial Steam Generators in Tiruppur | Naresh & Naresh Syndicate",
+      "description": "Explore portable and automatic steam generator options for garment pressing in Tiruppur. Ask about capacity, pressure and equipment compatibility."
+    },
+    {
+      "slug": "oil-fired-boiler",
+      "name": "Oil-Fired Boiler",
+      "image": "/images/oil-fired-boiler.webp",
+      "width": 1024,
+      "height": 1024,
+      "card": "Industrial steam generation for garment finishing.",
+      "lead": "Industrial steam for demanding finishing operations.",
+      "overview": "An oil-fired boiler uses heat from liquid fuel combustion to generate steam for compatible industrial equipment. It can support garment finishing operations with a suitable steam distribution system, provided it is correctly sized and installed in accordance with applicable safety requirements.",
+      "features": [
+        "Oil-fired steam generation: Uses a liquid-fuel heat source to produce steam for industrial applications.",
+        "Automatic operation: The original catalogue describes automatic operation; confirm the specific control system for the selected model.",
+        "Heat transfer design: Transfers combustion heat to water for steam generation, with fuel consumption dependent on operating conditions and model efficiency.",
+        "Multi-stage safety design: The original catalogue lists three stages of safety protection; exact devices, ratings and certifications must be confirmed."
+      ],
+      "specs": [
+        [
+          "Equipment type",
+          "Industrial oil-fired steam boiler"
+        ],
+        [
+          "Heat source",
+          "Liquid fuel; approved fuel grade to be confirmed"
+        ],
+        [
+          "Operating configuration",
+          "Automatic, as listed in original catalogue"
+        ],
+        [
+          "Safety configuration",
+          "Three-stage protection described in original catalogue; exact devices to be confirmed"
+        ]
+      ],
+      "details": "Request rated steam output, allowable working pressure, fuel grade and consumption, feedwater requirements, safety documentation and installation requirements. Do not select or operate a boiler based on this overview alone.",
+      "applications": [
+        "Industrial garment pressing: Supply steam to compatible pressing equipment through an appropriately designed steam network.",
+        "Garment finishing departments: Support steam-based finishing where the system is sized for the workload.",
+        "Multiple pressing workstations: Serve connected stations where capacity, distribution and pressure have been professionally assessed.",
+        "Textile production facilities: Support compatible steam-dependent operations, subject to equipment suitability and applicable regulations."
+      ],
+      "support": "Discuss steam demand, site conditions and fuel availability with our team. Boiler selection, installation, inspection and operation must be handled by appropriately qualified professionals in accordance with applicable requirements.",
+      "subject": "Product Enquiry – Oil-Fired Boiler",
+      "message": "I would like to enquire about an Oil-Fired Boiler for industrial garment finishing. Please share available models, rated steam output, working pressure, fuel requirements, safety documentation and technical support details.",
+      "title": "Oil-Fired Boilers in Tiruppur | Naresh & Naresh Syndicate",
+      "description": "Explore oil-fired steam boilers for industrial garment finishing. Enquire about steam output, fuel requirements, safety documentation and technical details."
+    }
+  ]
+}
