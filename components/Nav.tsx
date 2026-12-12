@@ -1,7 +1,10 @@
 "use client";
 import { useState, useRef, useEffect } from "react";
+import { usePathname } from "next/navigation";
 import { categories, menus } from "../data/site";
 export function Nav() {
+  const path = usePathname();
+  const active = (url: string) => path === url ? {className:"home", "aria-current":"page" as const} : {};
   const [open, set] = useState(-1),
     [mobile, mob] = useState(false);
   const ref = useRef<HTMLElement>(null),
@@ -60,10 +63,10 @@ export function Nav() {
           Menu <span>☰</span>
         </button>
         <div className={"navrow " + (mobile ? "shown" : "")}>
-          <a className="home" href="/">
+          <a {...active("/")} href="/">
             Home
           </a>
-          <a href="/about-us">About Us</a>
+          <a {...active("/about-us")} href="/about-us">About Us</a>
           <a href="/our-service">Our Service</a>
           {categories.map((c, i) =>
             i < 2 ? (

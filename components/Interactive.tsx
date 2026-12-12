@@ -5,6 +5,7 @@ export function useMotion() {
   const ref = useRef<HTMLDivElement>(null),
     [paused, pause] = useState(false),
     [engaged, engage] = useState(false),
+    [focused, focus] = useState(false),
     [enabled, enable] = useState(false);
   useEffect(() => {
     const media = matchMedia("(prefers-reduced-motion: reduce)");
@@ -25,10 +26,10 @@ export function useMotion() {
   }, []);
   return {
     ref,
-    running: enabled && !paused && !engaged,
+    running: enabled && !paused && !engaged && !focused,
     button: (
       <button
-        className="control"
+        className="motion-toggle"
         aria-label={paused ? "Play animation" : "Pause animation"}
         aria-pressed={paused}
         onClick={() => pause(!paused)}
@@ -37,11 +38,14 @@ export function useMotion() {
       </button>
     ),
     events: {
-      onPointerEnter: () => engage(true),
+      onPointerEnter: (e: React.PointerEvent) => engage(e.pointerType === "mouse"),
+      onPointerDown: () => engage(true),
+      onPointerUp: (e: React.PointerEvent) => engage(e.pointerType === "mouse"),
+      onPointerCancel: () => engage(false),
       onPointerLeave: () => engage(false),
-      onFocus: () => engage(true),
+      onFocus: (e: React.FocusEvent) => focus(e.target.matches(":focus-visible")),
       onBlur: (e: React.FocusEvent) => {
-        if (!e.currentTarget.contains(e.relatedTarget)) engage(false);
+        if (!e.currentTarget.contains(e.relatedTarget)) focus(false);
       },
     },
   };
@@ -97,7 +101,7 @@ export function Video({ src }: { src: string }) {
     else video.current?.pause();
   }, [m.running]);
   return (
-    <div ref={m.ref}>
+    <div ref={m.ref} {...m.events}>
       <video
         ref={video}
         src={src}
@@ -107,31 +111,6 @@ export function Video({ src }: { src: string }) {
         preload="metadata"
         aria-label="Machinery assembly"
       />
-      {m.button}
-    </div>
-  );
-}
-export function Ribbon({
-  children,
-  label,
-}: {
-  children: React.ReactNode;
-  label: string;
-}) {
-  const m = useMotion();
-  return (
-    <div ref={m.ref} aria-label={label} className="ribbon">
-      <div className="rail" tabIndex={0} {...m.events}>
-        <div
-          className="track"
-          style={{ animationPlayState: m.running ? "running" : "paused" }}
-        >
-          <div className="group">{children}</div>
-          <div className="group duplicate" aria-hidden="true" inert>
-            {children}
-          </div>
-        </div>
-      </div>
       {m.button}
     </div>
   );

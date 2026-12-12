@@ -114,7 +114,8 @@ try {
     reviews.map((r) => r[0]),
   );
   const marquee = page.locator(".testimonial-marquee");
-  await marquee.locator(".control").click();
+  await marquee.locator(".motion-toggle").focus();
+  await page.keyboard.press("Space");
   const groups = marquee.locator(".testimonial-group:not([aria-hidden])");
   assert.deepEqual(await groups.evaluateAll(nodes=>nodes.map(n=>n.children.length)),[6,5]);
   assert.deepEqual(await groups.evaluateAll(nodes=>nodes.map(n=>getComputedStyle(n).animationDirection)),["normal","reverse"]);

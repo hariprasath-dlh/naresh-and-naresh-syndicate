@@ -57,3 +57,8 @@ node scripts/verify.mjs
 ```
 Mobile Lighthouse on the local production preview measured Performance 97, Accessibility 100, Best Practices 100 and SEO 69. The SEO audit flagged the intentional demo noindex directive. The full run is saved in lighthouse-report.json. These are local lab measurements.
 The homepage refinement passed the production build and Edge regression suite across all nine widths. The updated suite decoded all eight company photos, verified muted inline assembly video playback, checked both carousel arrows and keyboard navigation, measured progress against scroll position, confirmed variable review heights and transparent footer branding, and checked 97 local URLs. SHA-256 hashes matched the supplied originals for all nine media files.
+## About page and production routing
+
+The pre-rendered About page is available at `/about-us`. Home and About share the supplier ribbon, review publication gate, footer and business entity. Keyboard users can Tab to each animation's motion toggle and press Space. Pointer hover or active touch pauses the ribbon, and reduced-motion mode shows all four supplier marks together.
+
+On the approved production domain cutover, configure a permanent redirect from the legacy company page `/about.php` to `/about-us` and verify the final canonical URL and sitemap. Preview builds retain noindex. The enquiry button opens the user's email client and the contact button leads to the footer.
