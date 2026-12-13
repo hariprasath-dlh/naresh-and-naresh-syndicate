@@ -42,6 +42,19 @@ try {
       ),
       "overflow at " + width,
     );
+    const rail=await page.locator(".bridge").boundingBox();
+    const brand=await page.locator("header .brand").boundingBox();
+    assert.equal(rail.y,0);
+    assert.ok(brand.y>=rail.y+rail.height-1);
+    const photos=page.locator(".archive-print img");
+    await photos.evaluateAll(nodes=>Promise.all(nodes.map(img=>img.decode())));
+    assert.deepEqual(await photos.evaluateAll(nodes=>nodes.map(img=>img.src.split("/").pop())),Array.from({length:8},(_,i)=>"about-slide-0"+(i+1)+".png"));
+    assert.ok(await photos.evaluateAll(nodes=>nodes.every(img=>Math.abs(img.offsetHeight-img.offsetWidth*img.naturalHeight/img.naturalWidth)<2)));
+    if(width>=1024)assert.ok(await page.locator("h1").evaluate(h=>h.offsetHeight/parseFloat(getComputedStyle(h).lineHeight)<3.1));
+    if(width<=680){
+      const board=await page.locator(".photos").boundingBox(),video=await page.locator("video").boundingBox();
+      assert.ok(video.y-board.y-board.height>=24);
+    }
   }
   const photos = page.locator(".photos img");
   assert.equal(await photos.count(), 8);

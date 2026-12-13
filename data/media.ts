@@ -12,7 +12,6 @@ export function homepageMedia() {
   }
   visit("");
   const name = (path: string) => path.slice(path.lastIndexOf("/") + 1);
-  const photos = paths.filter(path => /^about[-_ ]slide[-_ ]?\d+\.(webp|avif|png|jpe?g|gif)$/i.test(name(path)))
-    .sort((a,b) => name(a).localeCompare(name(b), "en", { numeric: true }));
+  const photos = paths.filter(path => /^\/images\/about-slide-0[1-8]\.png$/.test(path)).sort();
   return { photos, video: paths.find(path => name(path).toLowerCase() === "service-animation.mp4") };
 }

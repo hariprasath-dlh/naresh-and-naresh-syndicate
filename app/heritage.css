@@ -1,0 +1,25 @@
+.bridge-header:has(+.heritage-home){display:flex;flex-direction:column;padding-top:0}
+.bridge-header:has(+.heritage-home) .bridge{order:-1;margin:0}
+.bridge-header:has(+.heritage-home)>.wrap{padding-block:14px 0}
+.bridge-header:has(+.heritage-home) :is(.bridge-links>a,.bridge-parent>a,.dock-trigger,.dock-links>a){font-size:clamp(22px,2vw,31px);font-weight:700}
+.bridge-header:has(+.heritage-home) .dropdown-mark{scale:1.12}
+.heritage-home .intro{position:relative;padding-block:clamp(18px,2vw,32px);gap:clamp(16px,3vw,42px);align-items:center}
+@media(min-width:681px){.heritage-home .intro:has(.photos){grid-template-columns:minmax(0,1.16fr) minmax(0,1fr)}}
+.heritage-home .intro h1{font-size:clamp(44px,5.2vw,76px);line-height:1.01;text-wrap:balance;max-width:none}
+.heritage-home .intro p:not([class]){margin-block:10px;max-width:59ch}
+.heritage-home .photos{container-type:inline-size;isolation:isolate;--height:clamp(280px,31vw,408px);height:var(--height);aspect-ratio:auto;margin:0}
+.archive-print{position:absolute;display:block;opacity:0;max-width:100%;padding:4px;background:white;box-shadow:0 2px 4px #28282826,0 9px 18px #28282822;transform:translateY(-4px) rotate(-2deg);transition:opacity .42s ease,transform .54s ease}
+.heritage-home .archive-print img{width:auto;height:auto;max-width:91cqw;max-height:calc(var(--height) - 26px);display:block;opacity:1;filter:none}
+.archive-print.underneath{opacity:1;z-index:1;transform:translate(-5px,3px) rotate(-3deg)}
+.archive-print.pinned{opacity:1;z-index:2;transform:rotate(.7deg)}
+.archive-print.pinned::after{content:"";position:absolute;top:0;left:50%;width:10px;height:10px;border-radius:50%;background:#f6cb1d;box-shadow:0 2px 3px #28282855}
+.heritage-home .photos .motion-toggle{inset:0;z-index:3;width:100%;height:100%;clip-path:none;opacity:0;border-radius:0}
+.heritage-home .photos:has(.motion-toggle:focus-visible){outline:2px solid #282828;outline-offset:2px}
+@media(max-width:680px){
+ .heritage-home .photos{--height:clamp(255px,80vw,360px)}
+ .archive-print.underneath{transform:translate(-2px,2px) rotate(-1deg)}
+ .heritage-home .intro{padding-bottom:14px;border-bottom:1px solid #28282826}
+ .heritage-home .intro::after{content:"";position:absolute;bottom:-1px;left:0;width:32px;height:2px;background:#f6cb1d}
+ .heritage-home .intro+.service{padding-top:16px}
+}
+@media(prefers-reduced-motion:reduce){.archive-print{transition:none}}

@@ -1,3 +1,4 @@
+import "./heritage.css";
 import { homepageMedia } from "../data/media";
 import { machineLinks } from "../data/sewing";
 import { MachineryCarousel } from "../components/MachineryCarousel";
@@ -31,7 +32,7 @@ export default function Home() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org", ...business}) }}
       />
       <Nav />
-      <main className="wrap" id="main">
+      <main className="wrap heritage-home" id="main">
         <section className={photos.length ? "intro" : "intro copy-only"}>
           <div>
             <p className="section-label">About Us</p>

@@ -67,13 +67,15 @@ export function Photos({ images }: { images: string[] }) {
     <div ref={m.ref} className="photos" {...m.events}>
 
         {images.map((src, i) => (
+          <span key={src} className={"archive-print"+(index === i ? " pinned" : i === (index+images.length-1)%images.length ? " underneath" : "")}>
           <img
             className={index === i ? "visible" : ""}
-            key={src}
             src={src}
+            decoding="async"
+            fetchPriority={i === 0 ? "high" : "low"}
             alt={"Company photograph " + (i + 1)}
             aria-hidden={i !== index}
-          />
+          /></span>
         ))}
       {m.button}
     </div>
