@@ -43,11 +43,21 @@ try {
       "overflow at " + width,
     );
   }
-  const photos = page.locator(".frame img");
+  const photos = page.locator(".photos img");
   assert.equal(await photos.count(), 8);
   await photos.evaluateAll(images => Promise.all(images.map(image => image.decode())));
-  await page.getByRole("button", {name: "Show photograph 8", exact:true}).click();
-  assert.match(await page.locator(".photofoot").innerText(), /08 \/ 08/);
+  await photos.first().scrollIntoViewIfNeeded();
+  const currentPhoto=()=>document.querySelector(".photos img.visible").src;
+  const first=await page.evaluate(currentPhoto);
+  await page.waitForFunction(src=>document.querySelector(".photos img.visible").src!==src,first);
+  const tick=Date.now(),second=await page.evaluate(currentPhoto);
+  await page.waitForFunction(src=>document.querySelector(".photos img.visible").src!==src,second);
+  assert.ok(Math.abs(Date.now()-tick-2000)<400);
+  await page.emulateMedia({reducedMotion:"reduce"});
+  const still=await page.evaluate(currentPhoto);
+  await page.waitForTimeout(2100);
+  assert.equal(await page.evaluate(currentPhoto),still);
+  await page.emulateMedia({reducedMotion:"no-preference"});
   const video = page.locator("video");
   await video.scrollIntoViewIfNeeded();
   await page.waitForFunction(() => {
@@ -73,21 +83,36 @@ try {
     assert.equal(await page.locator(".review-excerpt").first().evaluate(el => getComputedStyle(el).webkitLineClamp),"2");
     assert.ok(await page.locator(".footer-brand").evaluate(el => getComputedStyle(el).backgroundColor === "rgba(0, 0, 0, 0)"));
   }
-  await page.getByRole("button", { name: /Sewing Machines/ }).click();
+  assert.equal(await page.locator("header .brand a, header a.brand").count(),0);
+  const rail=page.locator(".bridge-links");
+  for(const url of new Set(await rail.locator("a").evaluateAll(nodes=>nodes.map(n=>n.href)))){
+    assert.ok((await page.request.get(url)).ok(),url);
+  }
+  const parent=rail.getByRole("link",{name:"Sewing Machines",exact:true});
+  await parent.hover();
+  await rail.getByText("Needle Detector",{exact:true}).hover();
   assert.ok(
-    await page.locator(".expanded").getByText("Needle Detector").isVisible(),
+    await rail.locator(".expanded").getByText("Needle Detector").isVisible(),
   );
   await page.waitForFunction(()=>getComputedStyle(document.querySelector('[data-menu="0"] .dropdown-mark'),"::after").transform === "matrix(1, 0, 0, 1, 0, 0)");
+  await rail.getByRole("button",{name:"Sewing Machines submenu"}).focus();
   await page.keyboard.press("Escape");
   await page.waitForFunction(()=>getComputedStyle(document.querySelector('[data-menu="0"] .dropdown-mark'),"::after").transform === "matrix(0, 1, -1, 0, 0, 0)");
   assert.equal(await page.locator(".expanded").count(), 0);
+  await parent.click();
+  await page.waitForURL("**/sewing-machines");
+  await page.goto(origin);
   await page.setViewportSize({ width: 390, height: 844 });
   await page.getByRole("button", { name: /Menu/ }).click();
-  await page.getByRole("button", { name: /Ironing Equipment/ }).click();
-  assert.ok(
-    await page.locator(".expanded").getByText("Oil Fired Boiler").isVisible(),
-  );
-  await page.locator("h1").click();
+  await page.getByRole("link", { name:"Ironing Equipment",exact:true }).click();
+  await page.locator("dialog .expanded").getByText("Oil Fired Boiler").waitFor();
+  await page.getByRole("link",{name:"Ironing Equipment",exact:true}).click();
+  await page.waitForURL("**/ironing-equipment");
+  await page.goto(origin);
+  await page.getByRole("button",{name:"Menu",exact:true}).click();
+  await page.mouse.click(5,5);
+  assert.equal(await page.locator("dialog[open]").count(),0);
+  assert.ok(await page.getByRole("button",{name:"Menu",exact:true}).evaluate(el=>el===document.activeElement));
   const search = page.getByRole("combobox");
   await search.fill("xyzz");
   assert.ok(

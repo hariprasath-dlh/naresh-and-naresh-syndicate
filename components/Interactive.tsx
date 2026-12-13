@@ -60,12 +60,12 @@ export function Photos({ images }: { images: string[] }) {
     [index, set] = useState(0);
   useEffect(() => {
     if (!m.running) return;
-    const t = setInterval(() => set((i) => (i + 1) % images.length), 2700);
+    const t = setInterval(() => set((i) => (i + 1) % images.length), 2000);
     return () => clearInterval(t);
   }, [m.running, images.length]);
   return (
     <div ref={m.ref} className="photos" {...m.events}>
-      <div className="frame">
+
         {images.map((src, i) => (
           <img
             className={index === i ? "visible" : ""}
@@ -75,26 +75,7 @@ export function Photos({ images }: { images: string[] }) {
             aria-hidden={i !== index}
           />
         ))}
-      </div>
-      <div className="photofoot">
-        <span>
-          {String(index + 1).padStart(2, "0")} /{" "}
-          {String(images.length).padStart(2, "0")}
-        </span>
-        <div>
-          {images.map((_, i) => (
-            <button
-              aria-label={"Show photograph " + (i + 1)}
-              aria-current={i === index}
-              onClick={() => set(i)}
-              key={i}
-            >
-              ━
-            </button>
-          ))}
-        </div>
-        {m.button}
-      </div>
+      {m.button}
     </div>
   );
 }

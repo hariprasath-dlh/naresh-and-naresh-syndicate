@@ -1,0 +1,20 @@
+.bridge-header .brand{cursor:default}
+.bridge-header .bridge{width:100%;max-width:none;padding:0;border-radius:0;background:#282828;color:white;box-shadow:0 6px 15px #28282825}
+.bridge-links{width:min(1440px,96%);margin:auto;display:flex;align-items:stretch;justify-content:space-between;position:relative}
+.bridge-links::before,.bridge-links::after{content:"";position:absolute;top:-9px;height:9px;width:2px;background:#f6cb1d;left:1%}.bridge-links::after{left:auto;right:1%}
+.bridge-links>a,.bridge-parent>a,.dock-links>a,.dock-trigger{font:600 clamp(20px,1.8vw,29px)/1.1 "Barlow Condensed",sans-serif;display:flex;align-items:center;padding:16px 6px;min-height:58px}
+.bridge-parent{display:flex;align-items:stretch}.bridge-parent button{padding:0 9px;color:inherit}.bridge a:hover,.bridge button:hover{color:#f6cb1d}.bridge a:focus-visible,.bridge button:focus-visible{outline:2px solid #f6cb1d;outline-offset:-3px}
+.bridge [aria-current=page]::before{content:"";width:5px;height:5px;border-radius:50%;background:#f6cb1d;margin-right:6px}
+.bridge-sub{position:absolute;top:100%;left:0;right:0;display:grid;grid-template-rows:0fr;visibility:hidden;background:#282828;transition:grid-template-rows .2s,visibility .2s;border-radius:0 0 14px 14px}
+.bridge-sub.expanded{visibility:visible;grid-template-rows:1fr}.bridge-sub>div{min-height:0;overflow:hidden;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}.bridge-sub a{display:block;padding:10px 16px;font-size:14px}
+.bridge .dock-trigger,.dock-sheet{display:none}
+@media(max-width:1000px),(hover:none),(pointer:coarse){
+.bridge-links{display:none}.bridge .dock-trigger{display:flex;width:100%;justify-content:space-between;align-items:center;padding-inline:5%;border-top:2px solid #f6cb1d}
+.dock-sheet[open]{display:block;position:fixed;inset:auto 0 0;margin:0;width:100%;max-width:none;max-height:85dvh;padding:0;border:0;border-radius:22px 22px 0 0;color:white;background:#282828;overscroll-behavior:contain;box-shadow:0 -8px 40px #0003;animation:dock-rise .24s ease-out}
+.dock-sheet::backdrop{background:#19191970}.dock-body{padding:12px 5% max(18px,env(safe-area-inset-bottom));position:relative}.dock-body::before{content:"";position:absolute;top:14px;left:calc(50% - 20px);width:40px;height:3px;background:#f6cb1d;border-radius:3px}
+.dock-close{display:block;margin-left:auto;width:44px;height:44px;font-size:28px}.dock-links>a,.dock-links .bridge-parent{border-bottom:1px solid #ffffff25}.dock-links>a,.dock-links .bridge-parent>a{width:100%;font-size:25px;padding:10px 4px;min-height:48px}.dock-links .dropdown-mark{margin-left:auto}
+.dock-sheet .bridge-sub{position:static}.dock-sheet .bridge-sub>div{grid-template-columns:1fr;max-height:32dvh;overscroll-behavior:contain}.dock-sheet .expanded>div{overflow-y:auto}.dock-sheet .bridge-sub a{min-height:44px}
+body:has(.dock-sheet[open]){overflow:hidden}
+}
+@keyframes dock-rise{from{transform:translateY(100%)}}
+@media(prefers-reduced-motion:reduce){.bridge *{animation:none!important;transition:none!important}}
