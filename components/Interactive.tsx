@@ -58,25 +58,27 @@ export function useMotion() {
 export function Photos({ images }: { images: string[] }) {
   const m = useMotion(),
     [index, set] = useState(0);
+  const [started,markStarted]=useState(false);
   useEffect(() => {
     if (!m.running) return;
-    const t = setInterval(() => set((i) => (i + 1) % images.length), 2000);
+    const t = setInterval(() => {markStarted(true);set(i=>(i+1)%images.length)}, 2000);
     return () => clearInterval(t);
   }, [m.running, images.length]);
   return (
     <div ref={m.ref} className="photos" {...m.events}>
 
-        {images.map((src, i) => (
-          <span key={src} className={"archive-print"+(index === i ? " pinned" : i === (index+images.length-1)%images.length ? " underneath" : "")}>
-          <img
-            className={index === i ? "visible" : ""}
-            src={src}
-            decoding="async"
-            fetchPriority={i === 0 ? "high" : "low"}
-            alt={"Company photograph " + (i + 1)}
-            aria-hidden={i !== index}
-          /></span>
-        ))}
+        {images.map((src,i)=>{
+          const next=(index+1)%images.length,previous=(index+images.length-1)%images.length;
+          const base=src.replace(".png","-enhanced");
+          const load=i===index||i===next||(started&&i===previous);
+          return <span key={src} className={"archive-print"+(index===i?" pinned":i===previous?" underneath":"")}>
+            {load&&<img className={index===i?"visible":""} src={base+"-640.webp"}
+              srcSet={[320,640,1200].map(w=>base+"-"+w+".webp "+w+"w").join(", ")}
+              sizes="(max-width:680px) 82vw, (max-width:1100px) 40vw, 540px"
+              decoding="async" fetchPriority={index===i?"high":"low"}
+              alt={"Company photograph "+(i+1)} aria-hidden={i!==index}/>}
+          </span>
+        })}
       {m.button}
     </div>
   );

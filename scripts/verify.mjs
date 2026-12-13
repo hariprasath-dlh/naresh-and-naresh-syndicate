@@ -48,7 +48,7 @@ try {
     assert.ok(brand.y>=rail.y+rail.height-1);
     const photos=page.locator(".archive-print img");
     await photos.evaluateAll(nodes=>Promise.all(nodes.map(img=>img.decode())));
-    assert.deepEqual(await photos.evaluateAll(nodes=>nodes.map(img=>img.src.split("/").pop())),Array.from({length:8},(_,i)=>"about-slide-0"+(i+1)+".png"));
+    assert.ok(await photos.evaluateAll(nodes=>nodes.every(img=>img.currentSrc.endsWith(".webp"))));
     assert.ok(await photos.evaluateAll(nodes=>nodes.every(img=>Math.abs(img.offsetHeight-img.offsetWidth*img.naturalHeight/img.naturalWidth)<2)));
     if(width>=1024)assert.ok(await page.locator("h1").evaluate(h=>h.offsetHeight/parseFloat(getComputedStyle(h).lineHeight)<3.1));
     if(width<=680){
@@ -57,7 +57,7 @@ try {
     }
   }
   const photos = page.locator(".photos img");
-  assert.equal(await photos.count(), 8);
+  assert.equal(await page.locator(".archive-print").count(),8);
   await photos.evaluateAll(images => Promise.all(images.map(image => image.decode())));
   await photos.first().scrollIntoViewIfNeeded();
   const currentPhoto=()=>document.querySelector(".photos img.visible").src;

@@ -44,3 +44,5 @@
 @media(max-width:380px){.index-detail ul{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.index-card{position:relative;top:auto}}
 @media(prefers-reduced-motion:no-preference){html:has(.service-page){scroll-behavior:smooth}}
+
+@media(max-width:680px){.service-intro{gap:8px;padding-block:16px}.service-dial{width:min(100%,280px);aspect-ratio:2.3}.service-jumps{margin-block:8px}}

@@ -1,8 +1,3 @@
-.bridge-header:has(+.heritage-home){display:flex;flex-direction:column;padding-top:0}
-.bridge-header:has(+.heritage-home) .bridge{order:-1;margin:0}
-.bridge-header:has(+.heritage-home)>.wrap{padding-block:14px 0}
-.bridge-header:has(+.heritage-home) :is(.bridge-links>a,.bridge-parent>a,.dock-trigger,.dock-links>a){font-size:clamp(22px,2vw,31px);font-weight:700}
-.bridge-header:has(+.heritage-home) .dropdown-mark{scale:1.12}
 .heritage-home .intro{position:relative;padding-block:clamp(18px,2vw,32px);gap:clamp(16px,3vw,42px);align-items:center}
 @media(min-width:681px){.heritage-home .intro:has(.photos){grid-template-columns:minmax(0,1.16fr) minmax(0,1fr)}}
 .heritage-home .intro h1{font-size:clamp(44px,5.2vw,76px);line-height:1.01;text-wrap:balance;max-width:none}

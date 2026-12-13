@@ -24,7 +24,7 @@ try {
   assert.equal(graph[2]["@type"],"BreadcrumbList");
   assert.equal(await page.locator(".ribbon-face").innerHTML(),homeRibbon);
   assert.equal(await page.locator(".paper-frame").count(),2);
-  await page.locator(".paper-frame img").evaluateAll(images=>Promise.all(images.map(image=>image.decode())));
+  for(const image of await page.locator(".paper-frame img").all()){await image.scrollIntoViewIfNeeded();await image.evaluate(el=>el.decode())}
   const track = page.locator(".brand-track");
   const ribbon = page.locator(".gold-ribbon");
   for(const width of [320,375,390,768,1024,1280,1440,1920]){
@@ -57,7 +57,7 @@ try {
   assert.equal(await track.evaluate(el=>getComputedStyle(el).animationName),"none");
   assert.ok(await page.locator(".brand-set").first().evaluate(el=>el.scrollWidth<=el.parentElement.parentElement.clientWidth+1));
   const links=await page.locator("main a").evaluateAll(nodes=>nodes.map(n=>n.getAttribute("href")));
-  assert.ok(links.includes("/#categories") && links.includes("#contact") && links.some(h=>h.startsWith("mailto:")));
+  assert.ok(links.includes("/#categories") && links.includes("/contact") && links.some(h=>h.startsWith("mailto:")));
   for(const url of new Set(links.filter(h=>h.startsWith("/")))) assert.ok((await page.request.get(origin+url)).ok(),url);
   assert.deepEqual(errors,[]);
   console.log("Passed About headings, photographs, schema, navigation, CTAs, eight widths, shared ribbon, hover/touch/keyboard controls and reduced motion.");
