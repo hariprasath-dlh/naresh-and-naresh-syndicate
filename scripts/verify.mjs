@@ -59,7 +59,7 @@ try {
   const photos = page.locator(".photos img");
   assert.equal(await page.locator(".archive-print").count(),8);
   await photos.evaluateAll(images => Promise.all(images.map(image => image.decode())));
-  await photos.first().scrollIntoViewIfNeeded();
+  await page.locator(".photos").scrollIntoViewIfNeeded();
   const currentPhoto=()=>document.querySelector(".photos img.visible").src;
   const first=await page.evaluate(currentPhoto);
   await page.waitForFunction(src=>document.querySelector(".photos img.visible").src!==src,first);

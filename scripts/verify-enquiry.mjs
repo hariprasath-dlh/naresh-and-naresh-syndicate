@@ -24,7 +24,7 @@ provider=(endpoint,options)=>{
  const body=JSON.parse(options.body);
  assert.deepEqual(body.to,["mail@nareshsyndicate.com"]);
  assert.equal(body.reply_to,data.email);
- assert.equal(body.text,[data.name,data.phone,data.email,"",data.message].join("\n"));
+ assert.equal(body.text,["Full Name: "+data.name,"Phone Number: "+data.phone,"Email Address: "+data.email,"Subject: "+data.subject,"",data.message].join("\n"));
  assert.equal(options.headers["Idempotency-Key"],data.requestId);
  return Response.json({id:"test-acceptance"});
 };

@@ -18,10 +18,20 @@ try {
  await form.getByRole("button",{name:"Spare Parts"}).click();
  assert.equal(await subject.inputValue(),"My own enquiry");
  for(const label of ["Full Name","Phone Number","Email Address","Subject","Message"])assert.ok(await form.getByRole("textbox",{name:label,exact:true}).isVisible());
- await page.getByRole("button",{name:/mail@nareshsyndicate/}).click();
+ await page.locator(".help-details").getByRole("button",{name:"Copy",exact:true}).click();
  await page.getByText("Email copied!",{exact:true}).waitFor();
  assert.equal(await page.evaluate(()=>navigator.clipboard.readText()),"mail@nareshsyndicate.com");
  assert.equal(await page.locator(".help-details a[href^=tel]").count(),2);
+ for(const scope of [".help-details","footer"]){
+   const offices=page.locator(scope+" .branch-details");
+   assert.equal(await offices.count(),2);
+   assert.deepEqual(await offices.locator("a[href^=tel]").evaluateAll(nodes=>nodes.map(n=>n.getAttribute("href"))),["tel:+919942915099","tel:+919842915090"]);
+   assert.match(await offices.first().textContent(),/332, Durai Complex/);
+   assert.match(await offices.last().textContent(),/444, Opposite to Kaadhir Salima Hall/);
+   assert.equal(await offices.getByText("Sunday: Closed",{exact:true}).count(),2);
+   assert.equal(await page.locator(scope+' a[href="mailto:mail@nareshsyndicate.com"]').count(),1);
+ }
+ assert.equal(await page.getByText("Use the contact form instead").getAttribute("href"),"#enquiry");
  const mapLinks=await page.locator(".help-location a").evaluateAll(nodes=>nodes.map(n=>n.href));
  assert.equal(mapLinks[0],mapLinks[1]);
  assert.equal(await page.locator(".help-location iframe").count(),1);

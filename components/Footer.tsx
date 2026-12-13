@@ -1,4 +1,5 @@
-import { menus, maps, address } from "../data/site";
+import { menus } from "../data/site";
+import {BranchDetails} from "./BranchDetails";
 import { Email } from "./Interactive";
 export function Footer(){return (
       <footer id="contact">
@@ -15,11 +16,9 @@ export function Footer(){return (
               </a>
             ))}
           </div>
+          <BranchDetails/>
           <div>
             <h3>Get in Touch</h3>
-            <a href={maps}>{address}</a>
-            <a href="tel:+919942915099">+91 99429 15099</a>
-            <a href="tel:+919842915090">+91 98429 15090</a>
             <Email />
           </div>
           <small>© Naresh &amp; Naresh Syndicate</small>

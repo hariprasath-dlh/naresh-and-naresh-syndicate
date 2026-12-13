@@ -1,5 +1,6 @@
 "use client";
 import { useEffect, useState, useRef } from "react";
+import {branchEmail} from "../data/branches";
 import sewing from "../data/sewing.json";
 import { products } from "../data/site";
 const searchableProducts = products.map(product => {
@@ -244,12 +245,13 @@ export function Email() {
   const [status, set] = useState("");
   return (
     <div className="email">
-      <a href="mailto:mail@nareshsyndicate.com">mail@nareshsyndicate.com</a>{" "}
+      <a href={"mailto:"+branchEmail}>{branchEmail}</a>{" "}
       <button
         onClick={async () => {
           try {
-            await navigator.clipboard.writeText("mail@nareshsyndicate.com");
-            set("Copied");
+            await navigator.clipboard.writeText(branchEmail);
+            set("Email copied!");
+            window.dispatchEvent(new CustomEvent("machinery-contact-intent",{detail:{channel:"email_copy",page:location.pathname}}));
           } catch {
             set("Select the address to copy");
           }

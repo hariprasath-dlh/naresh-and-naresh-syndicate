@@ -22,8 +22,8 @@ export async function POST(request:Request){
   if(limit.count>=6)return respond("Too many enquiries. Please try again later.",429);
   limit.count++;attempts.set(key,limit);
   try {
-    const result=await fetch("https://api.resend.com/emails",{method:"POST",headers:{Authorization:"Bearer "+process.env.RESEND_API_KEY,"Content-Type":"application/json","Idempotency-Key":requestId},body:JSON.stringify({from:process.env.ENQUIRY_FROM_EMAIL,to:["mail@nareshsyndicate.com"],reply_to:email,subject,text:[name.trim(),phone.trim(),email.trim(),"",message.trim()].join("\n")}),signal:AbortSignal.timeout(12000)});
-    if(result.ok && typeof (await result.json()).id==="string")return NextResponse.json({accepted:true});
+    const result=await fetch("https://api.resend.com/emails",{method:"POST",headers:{Authorization:"Bearer "+process.env.RESEND_API_KEY,"Content-Type":"application/json","Idempotency-Key":requestId},body:JSON.stringify({from:process.env.ENQUIRY_FROM_EMAIL,to:["mail@nareshsyndicate.com"],reply_to:email,subject,text:["Full Name: "+name.trim(),"Phone Number: "+phone.trim(),"Email Address: "+email.trim(),"Subject: "+subject.trim(),"",message.trim()].join("\n")}),signal:AbortSignal.timeout(12000)});
+    if(result.ok && Boolean((await result.json()).id?.trim()))return NextResponse.json({accepted:true});
   }catch{}
   return respond("Email acceptance could not be confirmed. Check the address and retry, or use your email app.",502);
 }
