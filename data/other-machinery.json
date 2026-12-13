@@ -1,0 +1,42 @@
+[
+  {
+    "id": "air-compressor",
+    "name": "Air Compressor",
+    "description": "Power your pneumatic operations with compressed air for compatible industrial machinery and garment production equipment.",
+    "image": "/images/Air Compressor.webp",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "id": "stabilizer",
+    "name": "Stabilizer",
+    "description": "Support consistent machine operation by regulating voltage and helping protect compatible equipment from voltage fluctuations.",
+    "image": "/images/Stabilizer.webp",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "id": "motors",
+    "name": "Motors",
+    "description": "Keep your production moving with motors suited to industrial machinery and garment manufacturing applications.",
+    "image": "/images/Motors.webp",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "id": "computerized-by-electric",
+    "name": "Computerized By Electric",
+    "description": "Explore electrically operated computerized equipment for controlled garment production operations.",
+    "image": "/images/Computerized By Electric.webp",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "id": "computerized-by-pneumatic",
+    "name": "Computerized by Pneumatic",
+    "description": "Discover computerized pneumatic equipment for garment production applications requiring compressed-air operation.",
+    "image": "/images/Computerized by Pneumatic.webp",
+    "width": 1024,
+    "height": 1024
+  }
+]

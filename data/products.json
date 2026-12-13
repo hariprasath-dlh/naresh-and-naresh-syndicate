@@ -23,7 +23,7 @@
   {
     "name": "Other Machinery",
     "category": "Other Machinery",
-    "image": "/images/home/air-comprosser.jpg",
+    "image": "/images/Air Compressor.webp",
     "url": "/other-machinery",
     "aliases": ""
   },
@@ -205,36 +205,36 @@
   {
     "name": "Air Compressor",
     "category": "Other Machinery",
-    "image": "/images/home/air-comprosser.jpg",
-    "url": "/other-machinery/air-compressor",
+    "image": "/images/Air Compressor.webp",
+    "url": "/other-machinery#air-compressor",
     "aliases": ""
   },
   {
     "name": "Stabilizer",
     "category": "Other Machinery",
-    "image": "/images/home/stabilizer.jpg",
-    "url": "/other-machinery/stabilizer",
+    "image": "/images/Stabilizer.webp",
+    "url": "/other-machinery#stabilizer",
     "aliases": ""
   },
   {
     "name": "Motors",
     "category": "Other Machinery",
-    "image": "/images/home/motor.jpg",
-    "url": "/other-machinery/motors",
+    "image": "/images/Motors.webp",
+    "url": "/other-machinery#motors",
     "aliases": ""
   },
   {
     "name": "Computerized By Electric",
     "category": "Other Machinery",
-    "image": "/images/home/attd.jpg",
-    "url": "/other-machinery/computerized-by-electric",
+    "image": "/images/Computerized By Electric.webp",
+    "url": "/other-machinery#computerized-by-electric",
     "aliases": ""
   },
   {
     "name": "Computerized by Pneumatic",
     "category": "Other Machinery",
-    "image": "/images/home/attdp.jpg",
-    "url": "/other-machinery/computerized-by-pneumatic",
+    "image": "/images/Computerized by Pneumatic.webp",
+    "url": "/other-machinery#computerized-by-pneumatic",
     "aliases": ""
   },
   {

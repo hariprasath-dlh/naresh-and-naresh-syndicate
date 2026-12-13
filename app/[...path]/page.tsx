@@ -1,4 +1,5 @@
 import { products } from "../../data/site";
+import machinery from "../../data/other-machinery.json";
 import { furniture } from "../../data/furniture";
 import { notFound, permanentRedirect } from "next/navigation";
 import { Nav } from "../../components/Nav";
@@ -18,6 +19,7 @@ export async function generateMetadata({ params }: Props) {
 }
 export default async function Destination({ params }: Props) {
   const segments=(await params).path;
+  if(segments.length===2 && segments[0]==="other-machinery" && machinery.some(item=>item.id===segments[1])) permanentRedirect("/other-machinery#"+segments[1]);
   if(segments.length===2 && segments[0]==="furniture"){
     const item=furniture.find(item=>item.id===segments[1]);
     if(item)permanentRedirect("/furniture#"+item.id);
