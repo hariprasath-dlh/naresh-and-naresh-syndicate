@@ -48,6 +48,7 @@ try{
    }
    await page.getByRole("link",{name:"Enquire Now"}).click();
    assert.equal(new URL(page.url()).hash,"#enquiry");
+   await page.waitForFunction(()=>document.querySelector("#enquiry-message")?.readOnly===false);
    const model=m.models.at(-1);
    assert.equal(await page.getByLabel("Subject",{exact:true}).inputValue(),"Product Enquiry – FDM "+model+" "+m.name.replace(/^FDM /,""));
    assert.equal(await page.getByLabel("Message",{exact:true}).inputValue(),"I would like to enquire about the "+m.name+" / "+model+". Please provide further product information and technical support details.");
@@ -61,6 +62,7 @@ try{
  }
  const undecided=machines.find(m=>m.models.length>1);
  await page.goto(origin+"/contact?product="+undecided.slug+"#enquiry");
+ await page.waitForFunction(()=>document.querySelector("#enquiry-message")?.readOnly===false);
  assert.equal(await page.getByLabel("Subject",{exact:true}).inputValue(),"Product Enquiry – FDM "+undecided.name);
  await page.goto(origin);await page.getByRole("combobox").fill("FD 767");
  assert.equal(await page.getByRole("option").first().getAttribute("href"),"/sewing-machines/overlock-machine");

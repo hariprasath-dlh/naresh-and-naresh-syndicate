@@ -6,6 +6,8 @@ const origin=process.env.TEST_URL || "http://127.0.0.1:3191";
 const browser=await chromium.launch({channel:"msedge"});
 try{
  const page=await browser.newPage();
+ // Catalogue navigation checks run independently of the third-party map.
+ await page.route("https://maps.google.com/**",route=>route.fulfill({status:200,contentType:"text/html",body:""}));
  const errors=[], submissions=[];
  page.on("pageerror",e=>errors.push(e.message));
  page.on("request",req=>{if(req.url().endsWith("/api/enquiry"))submissions.push(req.method())});

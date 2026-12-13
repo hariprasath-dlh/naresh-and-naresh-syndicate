@@ -1,6 +1,6 @@
 "use client";
 import {useEffect,useRef,useState} from "react";
-export function EnquiryForm({initialSubject,initialMessage,canSend,product,model,animatePrefill=false,furnitureNames=[]}:{furnitureNames?:string[];animatePrefill?:boolean;initialSubject:string;initialMessage:string;canSend:boolean;product:string;model:string}){
+export function EnquiryForm({initialSubject,initialMessage,product,model,animatePrefill=false,furnitureNames=[]}:{furnitureNames?:string[];animatePrefill?:boolean;initialSubject:string;initialMessage:string;product:string;model:string}){
  const [subject,S]=useState(initialSubject),[message,M]=useState(initialMessage),[email,E]=useState(""),[status,report]=useState(""),[busy,B]=useState(false);
  const [quantities,setQuantities]=useState<Record<string,string>>({});
  function updateQuantity(name:string,index:number,value:string){
@@ -41,17 +41,32 @@ export function EnquiryForm({initialSubject,initialMessage,canSend,product,model
    media.addEventListener("change",finish);
    return ()=>{cancelAnimationFrame(frame);media.removeEventListener("change",finish)};
  },[animatePrefill,initialSubject,initialMessage]);
- const draft="mailto:mail@nareshsyndicate.com?subject="+encodeURIComponent(subject)+"&body="+encodeURIComponent(message);
- return <form id="enquiry" className="enquiry-form" onSubmit={async e=>{
+ const [name,setName]=useState(""),[phone,setPhone]=useState(""),[category,setCategory]=useState("");
+ const generated=useRef(""), typing=useRef(0);
+ useEffect(()=>()=>cancelAnimationFrame(typing.current),[]);
+ function choose(value:string){
+   cancelAnimationFrame(typing.current);setCategory(value);
+   if(subject && subject!==generated.current)return;
+   const target=value+" – Naresh & Naresh Syndicate",start=performance.now();
+   function step(now:number){
+     const count=matchMedia("(prefers-reduced-motion: reduce)").matches?target.length:Math.ceil((now-start)/12);
+     generated.current=target.slice(0,count);S(generated.current);
+     if(count<target.length)typing.current=requestAnimationFrame(step);
+   }
+   step(start);
+ }
+ const draft="mailto:mail@nareshsyndicate.com?subject="+encodeURIComponent(subject)+"&body="+encodeURIComponent([name,phone,email,message].join("\n"));
+ const valid=[Boolean(name.trim()),/^(?=(?:\D*\d){7,15}\D*$)[+() \d-]+$/.test(phone),/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email),Boolean(subject.trim()),Boolean(message.trim())];
+ return <form id="enquiry" className="enquiry-form" data-category={category} onSubmit={async e=>{
    e.preventDefault();if(preparing||submitting.current)return;
    if(furnitureNames.some(name=>!/^[1-9][0-9]*$/.test(quantities[name]||""))){report("Enter a positive whole-number quantity for each selected item.");return}
    if(!subject.trim()||!message.trim()){report("Enter a subject and a message.");return}
-   if(!canSend){location.href=draft;report("Finish sending your enquiry in your email app.");return}
+   if(valid.includes(false)){report("Check the five required fields, including the phone number and email address.");return}
    submitting.current=true;B(true);report("");
-   const payload=JSON.stringify([email,subject,message]);
+   const payload=JSON.stringify([name,phone,email,subject,message]);
    if(payload!==attempt.current.payload)attempt.current={payload,id:crypto.randomUUID()};
    try{
-    const res=await fetch("/api/enquiry",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({email,subject,message,requestId:attempt.current.id})});
+    const res=await fetch("/api/enquiry",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({name,phone,email,subject,message,website:new FormData(e.currentTarget).get("website"),requestId:attempt.current.id})});
     const data=await res.json();
     if(!res.ok || !data.accepted){report(data.error||"Email acceptance could not be confirmed.");return}
     report("Your enquiry was accepted for sending.");
@@ -59,12 +74,19 @@ export function EnquiryForm({initialSubject,initialMessage,canSend,product,model
     M("");
    }catch{report("Email acceptance could not be confirmed. You can try again or use your email app.")}finally{submitting.current=false;B(false)}
  }}>
+ <h2>How can we help?</h2><fieldset className="help-categories" disabled={preparing||busy}><legend>Enquiry category</legend>{["Product Enquiry","Technical Support","Spare Parts","General Enquiry"].map(item=><button key={item} type="button" aria-pressed={category===item} onClick={()=>choose(item)}>{item}</button>)}</fieldset>
+ <progress aria-label="Completed required fields" max={5} value={valid.filter(Boolean).length}/>
+ <input className="help-trap" aria-hidden="true" tabIndex={-1} autoComplete="off" name="website"/>
+ {[
+  {label:"Full Name",type:"text",value:name,set:setName,placeholder:"Enter your full name",auto:"name",max:120},
+  {label:"Phone Number",type:"tel",value:phone,set:setPhone,placeholder:"Enter your phone number",auto:"tel",max:32},
+  {label:"Email Address",type:"email",value:email,set:E,placeholder:"yourname@example.com",auto:"email",max:254},
+  {label:"Subject",type:"text",value:subject,set:(v:string)=>{cancelAnimationFrame(typing.current);generated.current="";S(v)},placeholder:"What can we help you with?",auto:"off",max:240}
+ ].map((field,i)=><label className="help-field" key={field.label}><span>{field.label}</span><input aria-label={field.label} id={i===3?"enquiry-subject":undefined} type={field.type} autoComplete={field.auto} maxLength={field.max} required readOnly={busy||(i===3&&preparing)} value={field.value} placeholder={field.placeholder} onChange={e=>field.set(e.target.value)}/>{valid[i]&&<i aria-hidden="true">✓</i>}</label>)}
+ <label className="help-field"><span>Message</span><textarea aria-label="Message" id="enquiry-message" readOnly={preparing||busy} required maxLength={5000} rows={5} placeholder="Tell us about your requirements..." value={message} onChange={e=>M(e.target.value)}/>{valid[4]&&<i aria-hidden="true">✓</i>}</label>
  {furnitureNames.length>0&&<fieldset className="booking-quantities" disabled={preparing||busy}><legend>Furniture quantities</legend>{furnitureNames.map((name,index)=><label key={name}>{name}<input type="text" inputMode="numeric" pattern="[1-9][0-9]*" required value={quantities[name]||""} onChange={e=>{
    if(/^[0-9]*$/.test(e.target.value))updateQuantity(name,index,e.target.value);
  }}/></label>)}</fieldset>}
- {canSend&&<label>Your email<input type="email" autoComplete="email" required maxLength={254} value={email} onChange={e=>E(e.target.value)}/></label>}
- <label htmlFor="enquiry-subject">Subject</label><input id="enquiry-subject" readOnly={preparing} required maxLength={240} value={subject} onChange={e=>S(e.target.value)}/>
- <label htmlFor="enquiry-message">Message</label><textarea id="enquiry-message" readOnly={preparing} required maxLength={5000} rows={6} value={message} onChange={e=>M(e.target.value)}/>
- <button className="btn" disabled={busy||preparing}>{preparing?"Preparing…":canSend?(busy?"Sending…":"Send enquiry"):"Open in email app"}</button>
- {canSend&&!preparing&&!furnitureNames.length&&<a href={draft}>Use your email app</a>}<p role="status">{status}</p></form>
+ <button className="btn help-send" disabled={busy||preparing}>{preparing?"Preparing…":busy?"Sending…":"Send Message"} <span aria-hidden="true">➤</span></button>
+ <p role="status">{status}</p>{status&&!status.includes("accepted for sending")&&<a href={draft}>Use your email app</a>}</form>
 }

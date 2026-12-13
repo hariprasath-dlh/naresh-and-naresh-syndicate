@@ -39,7 +39,7 @@ export default function About(){
      <p>Naresh &amp; Naresh Syndicate is a garment machinery supplier in Tiruppur, Tamil Nadu, established in 1992 by Mr. S. Srinivasan.</p>
      <p>We supply industrial and domestic sewing machines, garment equipment, accessories and spare parts to meet a wide range of production needs.</p>
      <p>Our focus is simple — helping customers find the right machinery, with quality products and dependable support.</p></div>
-     <PaperFrame priority filename="about page company home img.webp" width={1024} height={768} alt="Naresh & Naresh Syndicate storefront with machinery and supplier signs"/></section>
+     <PaperFrame priority filename="about page company home img.png" width={1448} height={1086} alt="Naresh & Naresh Syndicate storefront with machinery and supplier signs"/></section>
    <section className="journey"><div><strong className="year">19<span>92</span></strong><p>The year our journey began.</p></div><div>
      <Heading line="A journey shaped by dedication." title="Our Story."/>
      <p>Founded by Mr. S. Srinivasan, Naresh &amp; Naresh Syndicate has spent more than three decades serving the garment machinery industry.</p>
@@ -50,12 +50,12 @@ export default function About(){
      <ol className="offer-list">{offers.map(([name,desc],index)=><li key={name}><a href={categories[index]?.url || "/our-service"}><span>0{index+1}</span><h3>{name}</h3><p>{desc}</p><b aria-hidden="true">↗</b></a></li>)}</ol><a href="/#categories" className="btn">Explore Our Products</a></section>
    <section><Heading line="Quality in every detail." title="What Makes Our Machinery Stand Out?"/>
      <ol className="quality-list">{features.map(([name,desc],index)=><li key={name}><small>0{index+1}</small><h3>{name}</h3><p>{desc}</p></li>)}</ol></section>
-   <section className="legacy-pair"><PaperFrame filename="about-slide-08.webp" width={1280} height={852} alt="Group standing beside sewing machinery at the Naresh & Naresh Syndicate exhibition booth"/><div>
+   <section className="legacy-pair"><PaperFrame filename="about-slide-08.png" width={2496} height={1660} alt="Group standing beside sewing machinery at the Naresh & Naresh Syndicate exhibition booth"/><div>
      <Heading line="Beyond business. Building relationships." title="Our Customers Come First."/>
      <p>We believe that supplying machinery is only the beginning of a customer relationship.</p><p>We aim to support customers when machinery-related difficulties arise and help them find suitable solutions.</p><p>By listening to customer feedback, we continue to improve our approach to product selection, quality and service.</p>
      <a className="btn" href="/our-service">Explore Our Services</a></div></section>
    <section className="legacy-enquiry"><Heading line="Your next step starts with a conversation." title="Let's Find the Right Machinery for Your Business."/>
      <p>Looking for industrial sewing machines, garment equipment, spare parts or technical support in Tiruppur?</p><p>Connect with our team to discuss your requirements and explore suitable machinery options.</p>
-     <a className="btn" href="mailto:mail@nareshsyndicate.com?subject=Garment%20machinery%20enquiry">Enquire Now</a> <a className="btn" href="#contact">Contact Our Team</a></section>
+     <a className="btn" href="mailto:mail@nareshsyndicate.com?subject=Garment%20machinery%20enquiry">Enquire Now</a> <a className="btn" href="/contact">Contact Our Team</a></section>
    <Brands/><ApprovedReviews/></main><Footer/></>;
 }
