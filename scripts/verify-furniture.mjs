@@ -21,8 +21,12 @@ try{
  for(const width of [320,390,768,1024,1440,1920]){
    await page.setViewportSize({width,height:740});
    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
-   assert.equal(await page.locator(".blueprint-gallery").evaluate(el=>getComputedStyle(el).gridTemplateColumns.split(" ").length),width>=1024?3:2);
-   assert.match(await page.locator(".blueprint-gallery").evaluate(el=>getComputedStyle(el).backgroundImage),/linear-gradient/);
+   assert.equal(await page.locator(".furniture-gallery").evaluate(el=>getComputedStyle(el).gridTemplateColumns.split(" ").length),width>=1024?3:2);
+   assert.equal(await page.locator(".furniture-gallery").evaluate(el=>getComputedStyle(el).backgroundImage),"none");
+   assert.ok(await page.locator(".drawing img").evaluateAll(images=>images.every(image=>{
+     const rect=image.getBoundingClientRect(),card=image.closest("button").getBoundingClientRect();
+     return image.complete && image.naturalWidth>0 && Math.abs(rect.width-card.width)<1 && Math.abs(rect.height-rect.width*image.naturalHeight/image.naturalWidth)<1;
+   })));
  }
  await page.setViewportSize({width:390,height:740});
  for(const name of ["Butterfly Table","Checking Table","Single Checking Table","Bench"]){
@@ -51,5 +55,5 @@ try{
  assert.equal(await page.locator(".booking-quantities input").count(),1);
  await page.goto(origin+"/furniture/bench");assert.match(page.url(),/\/furniture#bench$/);
  assert.deepEqual(errors,[]);assert.deepEqual(sent,[]);
- console.log("Passed six original images, order, blueprint, six viewport widths, keyboard selection, mobile summary/removal, booking destinations, editable prefills, quantity validation, edit preservation, legacy navigation and SEO. No automatic submission or browser errors.");
+ console.log("Passed six original images, order, full-width uncropped images, six viewport widths, keyboard selection, mobile summary/removal, booking destinations, editable prefills, quantity validation, edit preservation, legacy navigation and SEO. No automatic submission or browser errors.");
 }finally{await browser.close()}
