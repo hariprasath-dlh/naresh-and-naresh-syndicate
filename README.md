@@ -61,11 +61,17 @@ The homepage refinement passed the production build and Edge regression suite ac
 
 The pre-rendered About page is available at `/about-us`. Home and About share the supplier ribbon, review publication gate, footer and business entity. Keyboard users can Tab to each animation's motion toggle and press Space. Pointer hover or active touch pauses the ribbon, and reduced-motion mode shows all four supplier marks together.
 
-On the approved production domain cutover, configure a permanent redirect from the legacy company page `/about.php` to `/about-us` and verify the final canonical URL and sitemap. Preview builds retain noindex. The enquiry button opens the user's email client and the contact button leads to the footer.
+On the approved production domain cutover, configure a permanent redirect from the legacy company page `/about.php` to `/about-us` and verify the final canonical URL and sitemap. Preview builds retain noindex. Contact-page enquiries are submitted through the Contact form; the contact button leads to that page.
 ## Sewing showroom and enquiries
 
 The 19 product records in `data/sewing.json` retain the Word catalogue's features, model identifiers, specification rows and applications. The 15 family routes keep their existing URLs. The Lockstitch family links to five individual pages, including the original chain-stitch group. Confirm current catalogue values and configurations with the supplier before publication.
 
-The previous local Contact route was a placeholder. The legacy public site lists a third-party theme demo as the form action. The new form uses the business mailbox. By default it opens an editable draft in the visitor's email client. For direct submission, configure server-side RESEND_API_KEY and ENQUIRY_FROM_EMAIL for a verified sending domain. The server posts to the Resend emails endpoint with a fixed business recipient, reply-to address and idempotency key. An accepted provider response is distinct from delivery to an inbox. Email-app handoffs and provider errors do not trigger generate_lead. Verify sender ownership, delivery and spam controls before enabling public direct submission.
+### Contact enquiry email
+
+The Contact form validates the five required fields in the browser and again at `/api/enquiry`. The API route enforces same-origin submissions, rejects the honeypot and applies a per-client rate limit. Accepted requests are then posted to Web3Forms; the customer email is supplied as Reply-To. The form reports success and clears its fields only when Web3Forms accepts the request. Provider acceptance confirms that the provider accepted the message for processing; it does not independently prove inbox delivery.
+
+For local email submission, create an ignored `.env.local` file in the project root and set `WEB3FORMS_ACCESS_KEY` to the key for the recipient configured in Web3Forms. Never commit `.env.local` or paste a live key into source code or documentation. Restart the development server after changing environment values. Production environments must define the same variable in their server-side environment settings.
+
+The browser regression suite requires a running local site and Microsoft Edge. Contact category updates, form fields, branch links, map and responsive widths are checked by `node scripts/verify-contact.mjs`; set `TEST_URL` to override its default origin. Enquiry validation and API behaviour are checked by `node scripts/verify-enquiry.mjs`. These checks do not send live messages.
 
 Run `node scripts/verify-showroom.mjs` against the local production preview. The suite does not send live email.

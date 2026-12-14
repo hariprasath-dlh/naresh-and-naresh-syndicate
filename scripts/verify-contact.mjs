@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import {chromium} from "playwright-core";
-const origin=process.env.TEST_URL || "http://127.0.0.1:3191";
+const origin=process.env.TEST_URL || "http://localhost:3191";
 const browser=await chromium.launch({channel:"msedge"});
 try {
  const context=await browser.newContext({permissions:["clipboard-read","clipboard-write"]});
@@ -12,7 +12,7 @@ try {
  const subject=form.getByRole("textbox",{name:"Subject",exact:true});
  for(const category of ["Product Enquiry","Technical Support","Spare Parts","General Enquiry"]){
    await form.getByRole("button",{name:category,exact:true}).click();
-   await page.waitForFunction(value=>document.querySelector("#enquiry-subject").value===value,category+" – Naresh & Naresh Syndicate");
+   await page.waitForFunction(value=>document.querySelector("#enquiry-subject")?.value===value,category+" – Naresh & Naresh Syndicate");
  }
  await subject.fill("My own enquiry");
  await form.getByRole("button",{name:"Spare Parts"}).click();
